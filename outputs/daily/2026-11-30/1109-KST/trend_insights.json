@@ -1,0 +1,30 @@
+{
+  "summary": "일간 실행에서는 LLM 요약이 생성되지 않습니다.",
+  "top_topics": [
+    {
+      "topic_id": 0,
+      "topic_name": "Topic #0",
+      "summary": "",
+      "words": [
+        "5g",
+        "sa",
+        "산업",
+        "통신",
+        "갤럭시"
+      ]
+    },
+    {
+      "topic_id": 1,
+      "topic_name": "Topic #1",
+      "summary": "",
+      "words": [
+        "미용",
+        "의료기기",
+        "뷰티",
+        "멀티",
+        "에너지"
+      ]
+    }
+  ],
+  "evidence": {}
+}
