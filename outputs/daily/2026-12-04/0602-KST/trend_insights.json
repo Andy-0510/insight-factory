@@ -1,0 +1,102 @@
+{
+  "summary": "일간 실행에서는 LLM 요약이 생성되지 않습니다.",
+  "top_topics": [
+    {
+      "topic_id": 0,
+      "topic_name": "Topic #0",
+      "summary": "",
+      "words": [
+        "ai",
+        "리전",
+        "버핏은",
+        "버크셔",
+        "미국"
+      ]
+    },
+    {
+      "topic_id": 1,
+      "topic_name": "Topic #1",
+      "summary": "",
+      "words": [
+        "세무사",
+        "부정행위를",
+        "초소형",
+        "시험",
+        "혐의를"
+      ]
+    },
+    {
+      "topic_id": 2,
+      "topic_name": "Topic #2",
+      "summary": "",
+      "words": [
+        "아이폰",
+        "수리",
+        "부품",
+        "내부",
+        "애플은"
+      ]
+    },
+    {
+      "topic_id": 3,
+      "topic_name": "Topic #3",
+      "summary": "",
+      "words": [
+        "상업용",
+        "ipmx",
+        "네트워크",
+        "영상",
+        "디스플레이"
+      ]
+    },
+    {
+      "topic_id": 4,
+      "topic_name": "Topic #4",
+      "summary": "",
+      "words": [
+        "게임",
+        "갤럭시",
+        "넥슨",
+        "게임을",
+        "게이밍"
+      ]
+    },
+    {
+      "topic_id": 5,
+      "topic_name": "Topic #5",
+      "summary": "",
+      "words": [
+        "퍼스트",
+        "tv",
+        "ai",
+        "ces",
+        "로봇"
+      ]
+    },
+    {
+      "topic_id": 6,
+      "topic_name": "Topic #6",
+      "summary": "",
+      "words": [
+        "로보틱스",
+        "ces",
+        "현대모비스는",
+        "모빌리티",
+        "부품"
+      ]
+    },
+    {
+      "topic_id": 7,
+      "topic_name": "Topic #7",
+      "summary": "",
+      "words": [
+        "ai",
+        "지원한다",
+        "게이밍",
+        "aio",
+        "pc"
+      ]
+    }
+  ],
+  "evidence": {}
+}
