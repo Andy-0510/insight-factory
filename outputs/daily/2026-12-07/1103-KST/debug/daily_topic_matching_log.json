@@ -1,0 +1,175 @@
+{
+  "metadata": {
+    "date": "2026-12-07",
+    "assigned_count": 2,
+    "uncategorized_count": 0,
+    "embedding_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
+  },
+  "matching_process_log": [
+    "[WIN] Topic 0 -> 'Flexible_Display_Topic' (Score: 0.6269)",
+    "[SKIP] Key 'Flexible_Display_Topic'는 이미 선점됨. (Topic 1가 0.5140점으로 입찰 시도)",
+    "[WIN] Topic 1 -> 'Smartphone_Display_Topic' (Score: 0.4308)"
+  ],
+  "topic_similarity_scores": {
+    "0": [
+      [
+        "Flexible_Display_Topic",
+        0.626887857913971
+      ],
+      [
+        "Foldable_Display_Topic",
+        0.6143755912780762
+      ],
+      [
+        "Panel_Manufacturer",
+        0.5884133577346802
+      ],
+      [
+        "Smartphone_Display_Topic",
+        0.4708014130592346
+      ],
+      [
+        "OLED_Topic",
+        0.4648992121219635
+      ],
+      [
+        "Apple_Display_Topic",
+        0.45560842752456665
+      ],
+      [
+        "Set_Manufacturer",
+        0.4370548129081726
+      ],
+      [
+        "MicroLED_Topic",
+        0.4108540713787079
+      ],
+      [
+        "XR_Device_Topic",
+        0.40369027853012085
+      ],
+      [
+        "Gaming_Monitor_Topic",
+        0.3899143934249878
+      ],
+      [
+        "Transparent_Display_Topic",
+        0.37821584939956665
+      ],
+      [
+        "Automotive_Display_Topic",
+        0.3765307366847992
+      ],
+      [
+        "IT_OLED_Topic",
+        0.3432047367095947
+      ],
+      [
+        "TV_Display_Topic",
+        0.30476877093315125
+      ],
+      [
+        "Quantum_Dot_Topic",
+        0.28808772563934326
+      ],
+      [
+        "Display_Materials_Topic",
+        0.28018200397491455
+      ],
+      [
+        "Equipment_Maker",
+        0.23876160383224487
+      ],
+      [
+        "Platform_Company",
+        0.21375414729118347
+      ],
+      [
+        "Material_Supplier",
+        0.0618150532245636
+      ]
+    ],
+    "1": [
+      [
+        "Flexible_Display_Topic",
+        0.5139753818511963
+      ],
+      [
+        "Smartphone_Display_Topic",
+        0.43083328008651733
+      ],
+      [
+        "XR_Device_Topic",
+        0.4108409285545349
+      ],
+      [
+        "Gaming_Monitor_Topic",
+        0.4048502445220947
+      ],
+      [
+        "Quantum_Dot_Topic",
+        0.39742302894592285
+      ],
+      [
+        "Apple_Display_Topic",
+        0.37239205837249756
+      ],
+      [
+        "Automotive_Display_Topic",
+        0.3719888925552368
+      ],
+      [
+        "TV_Display_Topic",
+        0.3506664037704468
+      ],
+      [
+        "MicroLED_Topic",
+        0.33436137437820435
+      ],
+      [
+        "Platform_Company",
+        0.3307186961174011
+      ],
+      [
+        "Panel_Manufacturer",
+        0.32075241208076477
+      ],
+      [
+        "OLED_Topic",
+        0.3205394148826599
+      ],
+      [
+        "Foldable_Display_Topic",
+        0.29969674348831177
+      ],
+      [
+        "Display_Materials_Topic",
+        0.2708439826965332
+      ],
+      [
+        "Equipment_Maker",
+        0.2555364668369293
+      ],
+      [
+        "IT_OLED_Topic",
+        0.2458350956439972
+      ],
+      [
+        "Transparent_Display_Topic",
+        0.2335648536682129
+      ],
+      [
+        "Set_Manufacturer",
+        0.23239627480506897
+      ],
+      [
+        "Material_Supplier",
+        0.131559357047081
+      ]
+    ]
+  },
+  "final_mapping": {
+    "0": "Flexible_Display_Topic",
+    "1": "Smartphone_Display_Topic"
+  }
+}
