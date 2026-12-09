@@ -1,0 +1,66 @@
+{
+  "summary": "일간 실행에서는 LLM 요약이 생성되지 않습니다.",
+  "top_topics": [
+    {
+      "topic_id": 0,
+      "topic_name": "Topic #0",
+      "summary": "",
+      "words": [
+        "ai",
+        "기술",
+        "디스플레이",
+        "oled",
+        "사업"
+      ]
+    },
+    {
+      "topic_id": 1,
+      "topic_name": "Topic #1",
+      "summary": "",
+      "words": [
+        "이제",
+        "김승현",
+        "이게",
+        "그런",
+        "그래서"
+      ]
+    },
+    {
+      "topic_id": 2,
+      "topic_name": "Topic #2",
+      "summary": "",
+      "words": [
+        "oled",
+        "디스플레이",
+        "기술",
+        "부사장은",
+        "이주형"
+      ]
+    },
+    {
+      "topic_id": 3,
+      "topic_name": "Topic #3",
+      "summary": "",
+      "words": [
+        "슬라이더블",
+        "차량용",
+        "차량용 슬라이더블",
+        "oled",
+        "대한민국"
+      ]
+    },
+    {
+      "topic_id": 4,
+      "topic_name": "Topic #4",
+      "summary": "",
+      "words": [
+        "tv",
+        "중국",
+        "oled",
+        "3분기",
+        "프리미엄"
+      ]
+    }
+  ],
+  "evidence": {}
+}

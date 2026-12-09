@@ -1,0 +1,861 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Briefing (2026-12-09)</title>
+    <style>
+        /* CSS 스타일은 제공해주신 내용과 동일하게 유지합니다. */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            background-color: #f5f7fa;
+            padding: 20px;
+            line-height: 1.6;
+        }
+        .email-container {
+            max-width: 100%; /* 960px -> 100%로 변경 */
+            margin: 0 auto;
+            background: #ffffff;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+        .header {
+            background: linear-gradient(135deg, #1a2332 0%, #2d3e50 100%);
+            padding: 32px 40px;
+            color: #ffffff;
+        }
+        .header-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 16px;
+        }
+        .logo {
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: 2px;
+            color: #0066ff; /* 로고 색상 유지 또는 변경 가능 */
+            text-transform: uppercase;
+        }
+        .date {
+            font-size: 13px;
+            color: #a0aec0;
+        }
+        .title {
+            font-size: 28px;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+        .subtitle {
+            font-size: 14px;
+            color: #cbd5e0;
+        }
+        .content {
+            padding: 40px;
+        }
+        .section {
+            margin-bottom: 40px;
+        }
+        .section-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+            padding-bottom: 12px;
+            border-bottom: 2px solid #e2e8f0;
+        }
+        .section-number {
+            width: 32px;
+            height: 32px;
+            background: #0066ff;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 14px;
+            margin-right: 12px;
+        }
+        .section-title {
+            font-size: 18px;
+            font-weight: 700;
+            color: #1a2332;
+        }
+        .section-subtitle { 
+            font-size: 14px;
+            color: #718096;
+            margin-left: auto;
+        }
+        /* 그래프 이미지를 위한 스타일 추가 (선택 사항) */
+        img.report-graph {
+            max-width: 100%;
+            height: auto;
+            border: 1px solid #e2e8f0;
+            margin-top: 10px;
+            margin-bottom: 20px;
+            display: block; /* 가운데 정렬 등을 위해 block으로 설정 */
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .metric-box {
+            background: #f7fafc;
+            border-left: 4px solid #0066ff;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 4px;
+        }
+        .metric-row {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 12px;
+            align-items: baseline; /* 값과 레이블 정렬 */
+        }
+        .metric-label {
+            font-size: 13px;
+            color: #718096;
+            font-weight: 500;
+        }
+        .metric-value {
+            font-size: 24px;
+            font-weight: 700;
+            color: #1a2332;
+        }
+        .metric-change {
+            font-size: 14px;
+            font-weight: 600;
+            margin-left: 8px;
+        }
+        .change-up { color: #38a169; } /* 초록색으로 변경 */
+        .change-down { color: #e53e3e; } /* 빨간색으로 변경 */
+        .change-neutral { color: #718096; }
+        .spike-alert {
+            background: #fff5e6;
+            border: 1px solid #ff9500; /* 테두리 약간 얇게 */
+            border-left: 4px solid #ff9500; /* 왼쪽 강조 */
+            border-radius: 6px;
+            padding: 16px;
+            margin-top: 12px;
+            display: flex;
+            align-items: flex-start;
+        }
+        .alert-icon {
+            font-size: 20px;
+            margin-right: 12px;
+            color: #ff9500; /* 아이콘 색상 */
+        }
+        .alert-text {
+            font-size: 14px;
+            color: #744210;
+            line-height: 1.5;
+        }
+        .topic-card {
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 16px;
+        }
+        .topic-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 12px;
+        }
+        .topic-rank {
+            background: #0066ff;
+            color: white;
+            min-width: 28px; /* 최소 너비 보장 */
+            height: 28px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 14px;
+            padding: 0 4px; /* 내용 길어질 경우 대비 */
+        }
+        .topic-name {
+            font-size: 16px;
+            font-weight: 700;
+            color: #1a2332;
+            flex: 1;
+            margin-left: 12px;
+        }
+        .topic-score {
+            font-size: 13px;
+            color: #718096;
+            background: #f7fafc;
+            padding: 4px 12px;
+            border-radius: 12px;
+        }
+        .topic-description {
+            font-size: 14px;
+            color: #4a5568;
+            margin-bottom: 16px;
+            line-height: 1.6;
+        }
+        .action-block {
+            background: #f7fafc;
+            border-radius: 6px;
+            padding: 16px;
+            margin-top: 12px;
+        }
+        .action-item { margin-bottom: 12px; }
+        .action-item:last-child { margin-bottom: 0; }
+        .action-label {
+            font-size: 12px;
+            font-weight: 700;
+            color: #0066ff;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 4px;
+        }
+        .action-text {
+            font-size: 13px;
+            color: #2d3748;
+            line-height: 1.5;
+        }
+        .event-item {
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-left: 4px solid #00b8a9;
+            border-radius: 6px;
+            padding: 16px;
+            margin-bottom: 12px;
+        }
+        .event-meta {
+            display: flex;
+            align-items: center;
+            margin-bottom: 8px;
+            font-size: 12px;
+            color: #718096;
+        }
+        .event-type {
+            background: #00b8a9;
+            color: white;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-weight: 600;
+            margin-right: 8px;
+            text-transform: uppercase; /* 이벤트 타입 대문자 */
+        }
+        .event-company {
+            font-weight: 600;
+            color: #1a2332;
+        }
+        .event-title {
+            font-size: 14px;
+            font-weight: 600;
+            color: #1a2332;
+            margin-bottom: 8px;
+        }
+        .event-impact {
+            font-size: 13px;
+            color: #4a5568;
+            line-height: 1.5;
+        }
+        .article-link {
+            display: block;
+            background: #f7fafc;
+            border-left: 3px solid #0066ff;
+            padding: 12px 16px;
+            margin-bottom: 12px;
+            text-decoration: none;
+            color: inherit;
+            border-radius: 4px;
+            transition: all 0.2s;
+        }
+        .article-link:hover {
+            background: #edf2f7;
+            border-left-color: #00b8a9;
+        }
+        .article-title {
+            font-size: 14px;
+            font-weight: 600;
+            color: #1a2332;
+            margin-bottom: 4px;
+        }
+        /* 기사 요약 스타일 추가 */
+        .article-summary {
+            font-size: 13px;
+            color: #4a5568;
+            margin-top: 8px;
+            padding-left: 10px;
+            border-left: 2px solid #cbd5e0;
+        }
+        .article-meta {
+            font-size: 12px;
+            color: #718096;
+        }
+        .footer {
+            background: #f7fafc;
+            padding: 24px 40px;
+            text-align: center;
+            font-size: 12px;
+            color: #718096;
+            border-top: 1px solid #e2e8f0;
+        }
+        .footer-links { margin-top: 12px; }
+        .footer-link {
+            color: #0066ff;
+            text-decoration: none;
+            margin: 0 8px;
+        }
+
+        /* --- ▼▼▼ Spike Action Item CSS ▼▼▼ --- */
+        .alert-action-list {
+            margin-top: 12px;
+            padding-top: 12px;
+            border-top: 1px solid #ffc966; /* 주황색 구분선 */
+            list-style-type: none; /* 기본 불릿 제거 */
+            padding-left: 0;
+        }
+        .alert-action-item {
+            font-size: 13px;
+            font-weight: 600;
+            color: #744210; /* 어두운 주황색 계열 텍스트 */
+            position: relative;
+            padding-left: 20px; /* 아이콘을 위한 공간 */
+            margin-bottom: 6px;
+        }
+        .alert-action-item::before {
+            content: '➡️'; /* 액션 아이콘 */
+            position: absolute;
+            left: 0;
+            top: 0;
+            color: #ff9500; /* 아이콘 색상 */
+        }
+        .action-label-interpretation {
+            font-size: 12px;
+            font-weight: 700;
+            color: #0066ff; /* 테마 파란색 */
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 4px;
+        }
+        .action-text-interpretation {
+            font-size: 13px;
+            color: #0066ff; /* 테마 파란색 */
+            font-weight: 600; /* 굵게 */
+            line-height: 1.5;
+        }
+        /* --- ▼▼▼ 2xN Grid CSS (신호용) ▼▼▼ --- */
+        .signal-grid-2col {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 24px;
+            margin-top: 24px;
+            align-items: start;
+        }
+        /* 화면이 600px보다 작아지면 1줄로 변경 */
+        @media (max-width: 600px) {
+            .signal-grid-2col { grid-template-columns: 1fr; }
+        }
+        /* --- ▼▼▼ Event Fact Summary CSS ▼▼▼ --- */
+        .event-fact-summary {
+            font-size: 13px;
+            color: #4a5568;
+            line-height: 1.5;
+            margin-top: 10px;
+            padding-left: 10px;
+            border-left: 2px solid #cbd5e0;
+        }
+        .section-support {
+            font-size: 14px;
+            color: #535a64;
+            margin-top: 8px;
+            padding-left: 10px;
+            border-left: 2px solid #cbd5e0;
+        }
+        /* --- ▲▲▲ CSS 추가 완료 ▲▲▲ --- */
+    </style>
+</head>
+<body>
+    <div class="email-container">
+        <div class="header">
+            <div class="header-top">
+                <div class="logo">Insight Factory</div>
+                <div class="date">2026.12.09 (수)</div>
+            </div>
+            <div class="title">Daily Briefing</div>
+            <div class="subtitle">오늘의 시장 트렌드 한눈에 보기</div>
+        </div>
+
+        <div class="content">
+            <div class="section">
+                <div class="section-header">
+                    <div class="section-number">1</div>
+                    <div class="section-title">시장 활동 지표</div>
+                    <div class="section-subtitle">기사량 추세 & 이상 징후 탐지</div>
+                </div>
+                <div class="section-support">
+                시장의 '전체 기사량'이 평소보다 비정상적으로 급증했는지(Spike)를 차트로 확인하고, LLM이 분석한 급등의 핵심 원인을 파악할 수 있음
+                </div> <br>
+
+                <img src="fig/timeseries.png" alt="시장 활동량 시계열 그래프" class="report-graph">
+                <div class="section-subtitle">고관여 기사란? 산업 연관 키워드로 수집된 기사들 중 디스플레이 키워드에 가중치를 반영하여 도출된 관련성 높은 기사</div>
+
+                <div class="metric-box">
+                    <div class="metric-row">
+                        <div class="metric-label">수집된 기사 수 (2026-12-08)</div>
+                        <div>
+                            <span class="metric-value">496</span>
+                            <span class="metric-change change-up">+12% WoW</span>
+                        </div>
+                    </div>
+                    <div class="metric-row">
+                        <div class="metric-label">기사량 변동 수준 (7일 이동평균 대비)</div>
+                        <div>
+                            <span class="metric-value">±6.7% 이하</span>
+                        </div>
+                    </div>
+                </div>
+
+                
+            <br><br>
+
+            <div class="section">
+                <div class="section-header">
+                    <div class="section-number">2</div>
+                    <div class="section-title">오늘의 키워드</div>
+                    <div class="section-subtitle">급격한 관심 ↑, 주목해야 할 키워드</div>
+                </div>
+
+                <div class="signal-grid-2col">
+
+                    
+                    <div class="topic-card">
+                        <div class="topic-header">
+                            <div class="topic-rank">1</div>
+                            <div class="topic-name">맥북</div>
+                            <div class="topic-score">+3.3σ</div>
+                        </div>
+                        <div class="topic-description">
+                            신형 맥북 프로 OLED 패널의 화면 깜빡임 및 눈 피로 유발 이슈가 부각되며 관심이 집중되었습니다.
+                        </div>
+
+                        <div class="action-block">
+                            <div class="action-item">
+                                <div class="action-label">Related Metrics</div>
+                                <div class="action-text">금일 언급량: 8, 전일 대비: +8</div>
+                            </div>
+                            <div class="action-item">
+                                <div class="action-label">Interpretation</div>
+                                <div class="action-text">OLED 품질 관리 강화 필요</div>
+                            </div>
+                            <div class="action-item">
+                                <div class="action-label">Next Step</div>
+                                <div class="action-text">&#39;맥북&#39; 관련 상세 기사 및 경쟁사 반응 모니터링</div>
+                            </div>
+                        </div>
+                    </div>
+                        
+                    <div class="topic-card">
+                        <div class="topic-header">
+                            <div class="topic-rank">2</div>
+                            <div class="topic-name">폴더블</div>
+                            <div class="topic-score">+2.5σ</div>
+                        </div>
+                        <div class="topic-description">
+                            삼성디스플레이 부사장의 은탑산업훈장 수상과 폴더블폰 신기술 및 부품주 움직임이 주목받으며 급등했습니다.
+                        </div>
+
+                        <div class="action-block">
+                            <div class="action-item">
+                                <div class="action-label">Related Metrics</div>
+                                <div class="action-text">금일 언급량: 10, 전일 대비: +10</div>
+                            </div>
+                            <div class="action-item">
+                                <div class="action-label">Interpretation</div>
+                                <div class="action-text">폴더블 시장 성장 기대감</div>
+                            </div>
+                            <div class="action-item">
+                                <div class="action-label">Next Step</div>
+                                <div class="action-text">&#39;폴더블&#39; 관련 상세 기사 및 경쟁사 반응 모니터링</div>
+                            </div>
+                        </div>
+                    </div>
+                        
+                    <div class="topic-card">
+                        <div class="topic-header">
+                            <div class="topic-rank">3</div>
+                            <div class="topic-name">애플</div>
+                            <div class="topic-score">+2.0σ</div>
+                        </div>
+                        <div class="topic-description">
+                            신제품 출시 루머와 자가 수리 확대, 홈뷰 출시 추진 등 다양한 소식이 애플 키워드 급증을 견인했습니다.
+                        </div>
+
+                        <div class="action-block">
+                            <div class="action-item">
+                                <div class="action-label">Related Metrics</div>
+                                <div class="action-text">금일 언급량: 12, 전일 대비: +7</div>
+                            </div>
+                            <div class="action-item">
+                                <div class="action-label">Interpretation</div>
+                                <div class="action-text">신규 디스플레이 수요 증가 기대</div>
+                            </div>
+                            <div class="action-item">
+                                <div class="action-label">Next Step</div>
+                                <div class="action-text">핵심 토픽 &#39;Foldable_Display_Topic&#39; 관련 신호입니다. 3번 섹션(키워드 감성분석)에서 해당 토픽의 감성 변동을 교차 확인하세요.</div>
+                            </div>
+                        </div>
+                    </div>
+                        
+                    <div class="topic-card">
+                        <div class="topic-header">
+                            <div class="topic-rank">4</div>
+                            <div class="topic-name">도우인시스</div>
+                            <div class="topic-score">+1.9σ</div>
+                        </div>
+                        <div class="topic-description">
+                            관련 기사 없음.
+                        </div>
+
+                        <div class="action-block">
+                            <div class="action-item">
+                                <div class="action-label">Related Metrics</div>
+                                <div class="action-text">금일 언급량: 4, 전일 대비: +4</div>
+                            </div>
+                            <div class="action-item">
+                                <div class="action-label">Interpretation</div>
+                                <div class="action-text">분석 불가</div>
+                            </div>
+                            <div class="action-item">
+                                <div class="action-label">Next Step</div>
+                                <div class="action-text">&#39;도우인시스&#39; 관련 상세 기사 및 경쟁사 반응 모니터링</div>
+                            </div>
+                        </div>
+                    </div>
+                         </div>
+                    </div>
+
+            <div class="section">
+                <div class="section-header">
+                    <div class="section-number">3</div>
+                    <div class="section-title">실시간 Risk 키워드</div>
+                    <div class="section-subtitle">경계해야 할 시그널 탐지</div>                    
+                </div>
+                <div class="section-support">
+                특정 토픽의 부정 감성 점수가 급등할 때 이를 즉시 탐지하고, "근거 기사" 링크를 통해 리스크의 실체를 빠르게 파악할 수 있음
+                </div> <br>
+                
+                
+                    
+                    <div class="topic-card" style="border-left: 4px solid #e53e3e;"> 
+                        <div class="topic-header">
+                            <div class="topic-rank" style="background-color: #e53e3e;">!</div>
+                            <div class="topic-name">Quantum_Dot_Topic</div> 
+                            <div class="topic-score" style="color: #e53e3e;">하락폭: 0.06</div>
+                        </div>
+                        <div class="topic-description">
+                            <ul>     <li>         <strong>원인:</strong> 최근 공개된 기사들은 주로 OLED 기술 혁신 및 수상을 다루고 있으며, 이는 퀀텀닷(QD) 기술 자체의 직접적인 문제보다는 경쟁 기술인 OLED의 성과 부각으로 인해 상대적으로 QD 기술의 주목도가 낮아진 결과로 해석될 수 있습니다. 특히 LG디스플레이와 삼성디스플레이의 OLED 관련 긍정적 뉴스가 연이어 보도되면서, 투자자 및 시장의 관심이 OLED로 쏠리고 QD의 성장성에 대한 기대감이 일시적으로 위축되었을 가능성이 있습니다.     </li>     <li>         <strong>잠재적 영향:</strong> 디스플레이 제조 기업 입장에서는 QD 기술 관련 투자 및 R&D 방향 재검토에 대한 압박이 가중될 수 있습니다. 또한, QD 기술을 핵심 경쟁력으로 내세우는 기업은 시장의 관심 분산으로 인해 신규 투자 유치나 사업 확장에 어려움을 겪을 수 있으며, QD 기술 기반 제품의 판매 및 마케팅 전략 수정이 필요할 수 있습니다. 이는 장기적으로 QD 기술 생태계 전반의 성장 동력 약화로 이어질 가능성도 배제할 수 없습니다.     </li> </ul> 
+                        </div>
+                        <div class="action-block">
+                            <div class="action-item">
+                                <div class="action-label">Current Status</div>
+                                <div class="action-text">오늘 점수: 0.46, 7일 평균: 0.52</div>
+                            </div>
+                            <div class="action-item">
+                                <div class="action-label">Key Evidence Article (Most Negative)</div>
+                                <div class="action-text">
+                                    <a href="https://www.dailian.co.kr/news/view/1724932/?sc=Naver" target="_blank" style="color: #2d3748; text-decoration: underline;">
+                                        “단체자치서 주민자치로”…행안부, 주민주권 실현 중장기 로드맵 공개
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="topic-card" style="border-left: 4px solid #e53e3e;"> 
+                        <div class="topic-header">
+                            <div class="topic-rank" style="background-color: #e53e3e;">!</div>
+                            <div class="topic-name">## 토픽 이름 (5단어 이내):  **중국 OLED TV 시장 프리미엄 3분기**</div> 
+                            <div class="topic-score" style="color: #e53e3e;">하락폭: 0.05</div>
+                        </div>
+                        <div class="topic-description">
+                            <ul>     <li><strong>급락 원인:</strong> 중국발 저가 TV의 공세 심화로 인해 디스플레이 제조 기업들이 프리미엄 OLED 시장에서 경쟁 심화 및 수익성 악화 압박을 받고 있을 가능성이 높습니다. 이는 3분기 프리미엄 OLED TV 시장의 성장 둔화 또는 부정적 전망을 시사하며, 관련 토픽의 감성 점수 하락으로 이어졌을 수 있습니다.</li>     <li><strong>잠재적 영향:</strong> 디스플레이 제조 기업들은 중국 시장의 저가 공세에 대응하기 위해 원가 절감 노력을 강화하거나, 기술 혁신을 통한 차별화 전략으로 프리미엄 시장에서의 입지를 유지해야 하는 과제에 직면하게 됩니다. 특히, LG디스플레이의 차량용 OLED와 같은 신규 시장 개척이나 삼성전자의 물량 공세와 같은 전략적 대응이 더욱 중요해질 수 있습니다.</li> </ul> 
+                        </div>
+                        <div class="action-block">
+                            <div class="action-item">
+                                <div class="action-label">Current Status</div>
+                                <div class="action-text">오늘 점수: 0.46, 7일 평균: 0.51</div>
+                            </div>
+                            <div class="action-item">
+                                <div class="action-label">Key Evidence Article (Most Negative)</div>
+                                <div class="action-text">
+                                    <a href="https://www.pinpointnews.co.kr/news/articleView.html?idxno=512071" target="_blank" style="color: #2d3748; text-decoration: underline;">
+                                        삼성전자, 3분기 프리미엄 TV 시장 1위 수성…출하량 49%↑
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="topic-card" style="border-left: 4px solid #e53e3e;"> 
+                        <div class="topic-header">
+                            <div class="topic-rank" style="background-color: #e53e3e;">!</div>
+                            <div class="topic-name">**디스플레이 제조 기업 관점**에서 제시된 키워드 목록(슬라이더블, 차량용, 차량용 슬라이더블, oled, 대한민국)의 핵심 의미를 가장 잘 나타내는 토픽 이름은 다음과 같습니다.  **차량용 OLED 슬라이더블 디스플레이**</div> 
+                            <div class="topic-score" style="color: #e53e3e;">하락폭: 0.04</div>
+                        </div>
+                        <div class="topic-description">
+                            <ul><li>AI 분석 실패 (ResourceExhausted)</li></ul> 
+                        </div>
+                        <div class="action-block">
+                            <div class="action-item">
+                                <div class="action-label">Current Status</div>
+                                <div class="action-text">오늘 점수: 0.46, 7일 평균: 0.50</div>
+                            </div>
+                            <div class="action-item">
+                                <div class="action-label">Key Evidence Article (Most Negative)</div>
+                                <div class="action-text">
+                                    <a href="https://www.dailian.co.kr/news/view/1724932/?sc=Naver" target="_blank" style="color: #2d3748; text-decoration: underline;">
+                                        “단체자치서 주민자치로”…행안부, 주민주권 실현 중장기 로드맵 공개
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="topic-card" style="border-left: 4px solid #e53e3e;"> 
+                        <div class="topic-header">
+                            <div class="topic-rank" style="background-color: #e53e3e;">!</div>
+                            <div class="topic-name">**OLED 디스플레이 기술 선도 기업**</div> 
+                            <div class="topic-score" style="color: #e53e3e;">하락폭: 0.03</div>
+                        </div>
+                        <div class="topic-description">
+                            <ul> <li><b>원인:</b> 기사 제목들에서 주로 삼성디스플레이와 LG디스플레이의 기술 혁신 및 수상 소식이 긍정적인 감성을 나타내고 있음에도 불구하고, 전체적인 'OLED 디스플레이 기술 선도 기업' 토픽의 감성 점수가 하락한 것은, 현재 시장 전반에 걸쳐 OLED 기술의 혁신 속도 대비 가격 경쟁력 약화, 신규 적용 분야 확대 지연, 혹은 기존 기술의 한계점을 부각하는 부정적인 이슈가 다른 기사를 통해 잠재적으로 존재할 가능성을 시사합니다. 예를 들어, 신기술 개발 비용 증가, 패널 생산 수율 문제, 혹은 경쟁 기술(e.g., QD-OLED, MicroLED)의 부상으로 인한 시장 기대치 변화 등이 간접적으로 영향을 미쳤을 수 있습니다.</li> <li><b>잠재적 영향 (디스플레이 제조 기업 관점):</b> 감성 점수 하락은 투자자 및 시장의 OLED 기술에 대한 전반적인 신뢰도 또는 성장 기대치에 대한 미세한 하락 신호로 해석될 수 있습니다. 이는 신규 투자 유치 어려움, 주가 변동성 증가, 혹은 OLED 기술 채택을 고려하는 고객사(e.g., 스마트폰, TV, 자동차 제조사)의 의사결정에 미미한 영향을 미칠 수 있습니다. 제조 기업 입장에서는 단기적인 감성 점수 변화에 일희일비하기보다는, 실제 시장에서의 채택 확대, 비용 효율성 개선, 차세대 기술 개발 가속화를 통해 긍정적인 시장 인식을 재확립하는 것이 중요해질 것입니다.</li> </ul> 
+                        </div>
+                        <div class="action-block">
+                            <div class="action-item">
+                                <div class="action-label">Current Status</div>
+                                <div class="action-text">오늘 점수: 0.46, 7일 평균: 0.48</div>
+                            </div>
+                            <div class="action-item">
+                                <div class="action-label">Key Evidence Article (Most Negative)</div>
+                                <div class="action-text">
+                                    <a href="https://www.pinpointnews.co.kr/news/articleView.html?idxno=512071" target="_blank" style="color: #2d3748; text-decoration: underline;">
+                                        삼성전자, 3분기 프리미엄 TV 시장 1위 수성…출하량 49%↑
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                
+            </div>
+
+
+            <div class="section">
+                <div class="section-header">
+                    <div class="section-number">4</div>
+                    <div class="section-title">주요 이벤트 모니터링</div>
+                    <div class="section-subtitle">실시간 산업 동향 파악을 위한 주요 활동</div>
+                </div>
+                <div class="section-support">
+                최근 발생한 주요 기업들의 신제품 출시, 투자 등 주요 이벤트를 제공하여 매일 경쟁사 동향을 확인할 수 있음
+                </div> <br>
+
+                
+                <div class="event-item" style="border-left-color: #3b82f6;">
+                    <div class="event-meta">
+                        <span class="event-type" style="background-color: #3b82f6;">LAUNCH</span>
+                        <span> · 2026-12-09</span>
+                    </div>
+
+                    <div class="event-title">
+                        <a href="https://thetracker.co.kr/View.aspx?No=4346736" target="_blank" style="color: inherit; text-decoration: none;">
+                            LG전자 TV 사업 매각설 부인, LCD 패널 93% 중국 의존
+                        </a>
+                    </div>
+
+                    <div class="event-fact-summary">
+                        LG전자는 TV 사업 매각설을 부인했지만, LCD 패널 공급의 93%를 중국산에 의존하고 있는 것으로 드러났다. 이는 디스플레이 시장 내 공급망 의존도 심화와 잠재적 위험 요소를 시사한다.
+                    </div>
+
+                    
+                    <div class="action-block">
+
+                        
+                        <div class="action-item">
+                            <div class="action-label">Impact</div>
+                            <div class="action-text">LG전자의 중국산 LCD 패널 의존 심화는 향후 패널 가격 변동성 확대 및 지정학적 리스크에 따른 공급망 불안정성을 증가시켜 관련 시장 경쟁 구도에 영향을 미칠 수 있다.</div>
+                        </div>
+                        
+
+                        
+                        <div class="action-item">
+                            <div class="action-label">Next Step</div>
+                            <div class="action-text">디스플레이 제조 기업은 중국산 의존도를 낮추기 위한 자체 패널 생산 능력 강화 또는 다변화된 공급망 구축 전략을 조속히 수립해야 한다.</div>
+                        </div>
+                        
+                    </div>
+                    
+                </div>
+                
+                <div class="event-item" style="border-left-color: #3b82f6;">
+                    <div class="event-meta">
+                        <span class="event-type" style="background-color: #3b82f6;">LAUNCH</span>
+                        <span> · 2026-12-09</span>
+                    </div>
+
+                    <div class="event-title">
+                        <a href="https://www.joongangenews.com/news/articleView.html?idxno=569812" target="_blank" style="color: inherit; text-decoration: none;">
+                            삼성디스플레이 이주형 부사장, OLED 혁신 공로로 은탑산업훈장 수상
+                        </a>
+                    </div>
+
+                    <div class="event-fact-summary">
+                        삼성디스플레이 이주형 부사장이 OLED 기술 혁신에 기여한 공로를 인정받아 은탑산업훈장을 수상했습니다. 이는 OLED 기술 발전과 관련 산업 성장에 대한 국가적 기여를 의미합니다.
+                    </div>
+
+                    
+                    <div class="action-block">
+
+                        
+                        <div class="action-item">
+                            <div class="action-label">Impact</div>
+                            <div class="action-text">이번 수상은 삼성디스플레이의 OLED 기술 리더십을 다시 한번 강조하며, 경쟁사들에게 기술 개발 및 혁신에 대한 압박을 가할 수 있습니다.</div>
+                        </div>
+                        
+
+                        
+                        <div class="action-item">
+                            <div class="action-label">Next Step</div>
+                            <div class="action-text">경쟁사들은 자체 OLED 기술 강화 및 차세대 디스플레이 기술 연구 개발 투자를 확대하여 기술 격차를 줄이고 시장 경쟁력을 확보해야 합니다.</div>
+                        </div>
+                        
+                    </div>
+                    
+                </div>
+                
+                <div class="event-item" style="border-left-color: #3b82f6;">
+                    <div class="event-meta">
+                        <span class="event-type" style="background-color: #3b82f6;">LAUNCH</span>
+                        <span> · 2026-12-08</span>
+                    </div>
+
+                    <div class="event-title">
+                        <a href="http://www.inews24.com/view/2035240" target="_blank" style="color: inherit; text-decoration: none;">
+                            AI 특수, 파운드리·배터리·AR 안경 시장 급성장 주도
+                        </a>
+                    </div>
+
+                    <div class="event-fact-summary">
+                        AI 특수가 파운드리 시장의 30%, 배터리 시장의 114%, AR 안경 시장의 80% 성장을 견인하며 관련 산업의 폭발적인 수요 증가를 보여주고 있습니다. 이는 AI 기술 발전이 다양한 하드웨어 및 부품 시장에 광범위한 영향을 미치고 있음을 시사합니다.
+                    </div>
+
+                    
+                    <div class="action-block">
+
+                        
+                        <div class="action-item">
+                            <div class="action-label">Impact</div>
+                            <div class="action-text">AI 관련 기기 및 부품 수요 증가는 고성능 디스플레이에 대한 수요를 촉진하여, 특히 AR 안경과 같은 신규 디스플레이 시장의 성장을 가속화하고 기존 디스플레이 기술의 혁신을 요구할 것입니다.</div>
+                        </div>
+                        
+
+                        
+                        <div class="action-item">
+                            <div class="action-label">Next Step</div>
+                            <div class="action-text">AI 연산 및 데이터 처리에 필수적인 고해상도, 저지연, 고효율 디스플레이 기술 개발에 집중하고, AR 글래스 등 신규 폼팩터에 최적화된 디스플레이 솔루션 확보를 검토해야 합니다.</div>
+                        </div>
+                        
+                    </div>
+                    
+                </div>
+                
+                <div class="event-item" style="border-left-color: #3b82f6;">
+                    <div class="event-meta">
+                        <span class="event-type" style="background-color: #3b82f6;">LAUNCH</span>
+                        <span> · 2026-12-08</span>
+                    </div>
+
+                    <div class="event-title">
+                        <a href="http://www.inews24.com/view/2034844" target="_blank" style="color: inherit; text-decoration: none;">
+                            화웨이, &#39;와이드형&#39; 스마트폰 출시하며 중국 시장 경쟁 심화
+                        </a>
+                    </div>
+
+                    <div class="event-fact-summary">
+                        화웨이가 접지 않는 형태의 화면이 넓은 &#39;와이드형&#39; 스마트폰을 출시하며 중국 스마트폰 시장에 새로운 경쟁 구도를 형성했다. 이는 기존 폴더블 폰과는 다른 접근 방식으로, 사용자 경험 확대를 위한 업계의 노력을 보여준다.
+                    </div>
+
+                    
+                    <div class="action-block">
+
+                        
+                        <div class="action-item">
+                            <div class="action-label">Impact</div>
+                            <div class="action-text">스마트폰 폼팩터의 다양화 추세를 가속화하며, 디스플레이 패널 제조사들에게는 새로운 크기와 형태의 패널 생산 역량 강화 필요성을 제기할 수 있다.</div>
+                        </div>
+                        
+
+                        
+                        <div class="action-item">
+                            <div class="action-label">Next Step</div>
+                            <div class="action-text">다양한 폼팩터에 대응 가능한 유연한 디스플레이 패널 생산 라인 구축 및 기술 개발에 집중하여 시장 변화에 선제적으로 대응해야 한다.</div>
+                        </div>
+                        
+                    </div>
+                    
+                </div>
+                 </div>
+
+            <div class="section">
+                <div class="section-header">
+                    <div class="section-number">5</div>
+                    <div class="section-title">지금 주목해야 할 뉴스 TOP 3</div>
+                </div>
+
+                
+                <a href="http://www.inews24.com/view/2035240" class="article-link" target="_blank"> <div class="article-title">
+                        AI 특수의 확장⋯파운드리 30%↑·배터리 114%↑·AR 안경 80%↑
+                    </div>
+                    <div class="article-meta">아이뉴스24 · 2026-12-08</div>
+                    <div class="article-summary">
+                        &gt; 요약 모델 초기화 실패. </div>
+                </a>
+                
+                <a href="https://www.digitaltoday.co.kr/news/articleView.html?idxno=721651" class="article-link" target="_blank"> <div class="article-title">
+                        애플, 2027년 상반기 아이패드 3종 출시설…뭐가 달라지나
+                    </div>
+                    <div class="article-meta">디지털투데이 (DigitalToday) · 2026-12-09</div>
+                    <div class="article-summary">
+                        &gt; 요약 모델 초기화 실패. </div>
+                </a>
+                
+                <a href="https://www.sentv.co.kr/article/view/sentv202612090066" class="article-link" target="_blank"> <div class="article-title">
+                        이주형 삼성디스플레이 부사장, OLED 기술 개발 공로 은탑산업훈장
+                    </div>
+                    <div class="article-meta">(주) 서울경제티브이 · </div>
+                    <div class="article-summary">
+                        &gt; 요약 모델 초기화 실패. </div>
+                </a>
+                
+            </div>
+        </div>
+
+        <div class="footer">
+            <div>
+                “이 보고서는 AI 기반 트렌드 분석 시스템을 통해 작성되었습니다.”<br>
+                문의:  thecki85@gmail.com | 010.5353.1145 <br>
+                - Business Development Team -
+            </div>
+            <!--
+            <div class="footer-links">
+                <a href="#" class="footer-link">대시보드 보기</a> |
+                <a href="#" class="footer-link">설정 변경</a> |
+                <a href="#" class="footer-link">수신거부</a>
+            </div>
+            -->
+        </div>
+    </div>
+</body>
+</html>
