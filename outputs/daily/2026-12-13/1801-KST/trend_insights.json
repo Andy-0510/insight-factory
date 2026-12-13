@@ -1,0 +1,90 @@
+{
+  "summary": "일간 실행에서는 LLM 요약이 생성되지 않습니다.",
+  "top_topics": [
+    {
+      "topic_id": 0,
+      "topic_name": "Topic #0",
+      "summary": "",
+      "words": [
+        "ai",
+        "특허",
+        "할인",
+        "중국",
+        "재활용"
+      ]
+    },
+    {
+      "topic_id": 1,
+      "topic_name": "Topic #1",
+      "summary": "",
+      "words": [
+        "구글",
+        "데이터",
+        "미국",
+        "이재용",
+        "ai"
+      ]
+    },
+    {
+      "topic_id": 2,
+      "topic_name": "Topic #2",
+      "summary": "",
+      "words": [
+        "디스플레이",
+        "ces",
+        "차량용",
+        "로봇",
+        "휴머노이드"
+      ]
+    },
+    {
+      "topic_id": 3,
+      "topic_name": "Topic #3",
+      "summary": "",
+      "words": [
+        "소재",
+        "사업",
+        "사업을",
+        "지분",
+        "고부가"
+      ]
+    },
+    {
+      "topic_id": 4,
+      "topic_name": "Topic #4",
+      "summary": "",
+      "words": [
+        "oled",
+        "중국",
+        "패널",
+        "원가",
+        "생산"
+      ]
+    },
+    {
+      "topic_id": 5,
+      "topic_name": "Topic #5",
+      "summary": "",
+      "words": [
+        "아이폰",
+        "ai",
+        "메모리",
+        "삼성전자는",
+        "갤럭시"
+      ]
+    },
+    {
+      "topic_id": 6,
+      "topic_name": "Topic #6",
+      "summary": "",
+      "words": [
+        "아날로그",
+        "주행",
+        "마이크로",
+        "차량",
+        "디자인"
+      ]
+    }
+  ],
+  "evidence": {}
+}
