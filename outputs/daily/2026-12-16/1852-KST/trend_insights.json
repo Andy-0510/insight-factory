@@ -1,0 +1,90 @@
+{
+  "summary": "일간 실행에서는 LLM 요약이 생성되지 않습니다.",
+  "top_topics": [
+    {
+      "topic_id": 0,
+      "topic_name": "Topic #0",
+      "summary": "",
+      "words": [
+        "자율주행",
+        "ai",
+        "자동차",
+        "tv",
+        "qled"
+      ]
+    },
+    {
+      "topic_id": 1,
+      "topic_name": "Topic #1",
+      "summary": "",
+      "words": [
+        "하이브리드",
+        "주행",
+        "차세대",
+        "안전",
+        "적용했다"
+      ]
+    },
+    {
+      "topic_id": 2,
+      "topic_name": "Topic #2",
+      "summary": "",
+      "words": [
+        "ict",
+        "수출",
+        "역대",
+        "반도체",
+        "동월"
+      ]
+    },
+    {
+      "topic_id": 3,
+      "topic_name": "Topic #3",
+      "summary": "",
+      "words": [
+        "제품이",
+        "제품은",
+        "배터리",
+        "가장",
+        "lg전자"
+      ]
+    },
+    {
+      "topic_id": 4,
+      "topic_name": "Topic #4",
+      "summary": "",
+      "words": [
+        "게임",
+        "게이밍",
+        "맥북",
+        "게임을",
+        "모니터"
+      ]
+    },
+    {
+      "topic_id": 5,
+      "topic_name": "Topic #5",
+      "summary": "",
+      "words": [
+        "갤럭시",
+        "플렉스",
+        "ces",
+        "화면을",
+        "슬라이더블"
+      ]
+    },
+    {
+      "topic_id": 6,
+      "topic_name": "Topic #6",
+      "summary": "",
+      "words": [
+        "rgb",
+        "tv",
+        "마이크로",
+        "컬러",
+        "마이크로 rgb"
+      ]
+    }
+  ],
+  "evidence": {}
+}
