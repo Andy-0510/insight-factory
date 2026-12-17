@@ -1,0 +1,102 @@
+{
+  "summary": "일간 실행에서는 LLM 요약이 생성되지 않습니다.",
+  "top_topics": [
+    {
+      "topic_id": 0,
+      "topic_name": "Topic #0",
+      "summary": "",
+      "words": [
+        "연구",
+        "ai",
+        "기반",
+        "새로운",
+        "관리"
+      ]
+    },
+    {
+      "topic_id": 1,
+      "topic_name": "Topic #1",
+      "summary": "",
+      "words": [
+        "하이브리드",
+        "주행",
+        "suv",
+        "차세대",
+        "차량"
+      ]
+    },
+    {
+      "topic_id": 2,
+      "topic_name": "Topic #2",
+      "summary": "",
+      "words": [
+        "rgb",
+        "마이크로",
+        "tv",
+        "마이크로 rgb",
+        "컬러"
+      ]
+    },
+    {
+      "topic_id": 3,
+      "topic_name": "Topic #3",
+      "summary": "",
+      "words": [
+        "제품이",
+        "제품은",
+        "배터리",
+        "가장",
+        "상대적으로"
+      ]
+    },
+    {
+      "topic_id": 4,
+      "topic_name": "Topic #4",
+      "summary": "",
+      "words": [
+        "반도체",
+        "미국",
+        "오른",
+        "ai",
+        "상승"
+      ]
+    },
+    {
+      "topic_id": 5,
+      "topic_name": "Topic #5",
+      "summary": "",
+      "words": [
+        "모니터",
+        "게임",
+        "화면",
+        "게이밍",
+        "ai"
+      ]
+    },
+    {
+      "topic_id": 6,
+      "topic_name": "Topic #6",
+      "summary": "",
+      "words": [
+        "갤럭시",
+        "폴더블폰",
+        "폴더블",
+        "화면을",
+        "폴드8"
+      ]
+    },
+    {
+      "topic_id": 7,
+      "topic_name": "Topic #7",
+      "summary": "",
+      "words": [
+        "북미",
+        "ai",
+        "비스포크",
+        "주방",
+        "보관"
+      ]
+    }
+  ],
+  "evidence": {}
+}
