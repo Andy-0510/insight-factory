@@ -4721,6 +4721,17 @@
     ]
   },
   "weekly": {
+    "2026-12-18": [
+      {
+        "time": "1019-KST",
+        "reports": [
+          {
+            "name": "weekly_report.html",
+            "path": "outputs/weekly/2026-12-18/1019-KST/weekly_report.html"
+          }
+        ]
+      }
+    ],
     "2026-12-11": [
       {
         "time": "2028-KST",
