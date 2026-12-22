@@ -1,0 +1,54 @@
+{
+  "summary": "일간 실행에서는 LLM 요약이 생성되지 않습니다.",
+  "top_topics": [
+    {
+      "topic_id": 0,
+      "topic_name": "Topic #0",
+      "summary": "",
+      "words": [
+        "미디어",
+        "경품",
+        "투자",
+        "제네시스",
+        "하나증권"
+      ]
+    },
+    {
+      "topic_id": 1,
+      "topic_name": "Topic #1",
+      "summary": "",
+      "words": [
+        "qd",
+        "컬러",
+        "퀀텀",
+        "퀀텀 크로마",
+        "크로마"
+      ]
+    },
+    {
+      "topic_id": 2,
+      "topic_name": "Topic #2",
+      "summary": "",
+      "words": [
+        "그램",
+        "lg",
+        "lg 그램",
+        "ai",
+        "16형"
+      ]
+    },
+    {
+      "topic_id": 3,
+      "topic_name": "Topic #3",
+      "summary": "",
+      "words": [
+        "가격",
+        "oled",
+        "연구원은",
+        "메모리",
+        "lg디스플레이"
+      ]
+    }
+  ],
+  "evidence": {}
+}
