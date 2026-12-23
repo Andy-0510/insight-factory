@@ -1,0 +1,138 @@
+{
+  "summary": "일간 실행에서는 LLM 요약이 생성되지 않습니다.",
+  "top_topics": [
+    {
+      "topic_id": 0,
+      "topic_name": "Topic #0",
+      "summary": "",
+      "words": [
+        "ai",
+        "oled",
+        "미국",
+        "중국",
+        "특허"
+      ]
+    },
+    {
+      "topic_id": 1,
+      "topic_name": "Topic #1",
+      "summary": "",
+      "words": [
+        "스마트빌딩",
+        "인증",
+        "캠퍼스",
+        "플래티넘",
+        "운영"
+      ]
+    },
+    {
+      "topic_id": 2,
+      "topic_name": "Topic #2",
+      "summary": "",
+      "words": [
+        "하반기",
+        "ds",
+        "기본급의",
+        "성과급",
+        "반도체"
+      ]
+    },
+    {
+      "topic_id": 3,
+      "topic_name": "Topic #3",
+      "summary": "",
+      "words": [
+        "배터리",
+        "gv90",
+        "주행",
+        "차량",
+        "전기"
+      ]
+    },
+    {
+      "topic_id": 4,
+      "topic_name": "Topic #4",
+      "summary": "",
+      "words": [
+        "rog",
+        "oled",
+        "qhd",
+        "4k",
+        "모니터"
+      ]
+    },
+    {
+      "topic_id": 5,
+      "topic_name": "Topic #5",
+      "summary": "",
+      "words": [
+        "qd",
+        "qd oled",
+        "oled",
+        "tv용",
+        "삼성디스플레이는"
+      ]
+    },
+    {
+      "topic_id": 6,
+      "topic_name": "Topic #6",
+      "summary": "",
+      "words": [
+        "oled",
+        "97인치",
+        "패널",
+        "초대형",
+        "lg디스플레이는"
+      ]
+    },
+    {
+      "topic_id": 7,
+      "topic_name": "Topic #7",
+      "summary": "",
+      "words": [
+        "정정",
+        "규모",
+        "결정",
+        "체결",
+        "따른"
+      ]
+    },
+    {
+      "topic_id": 8,
+      "topic_name": "Topic #8",
+      "summary": "",
+      "words": [
+        "디스플레이",
+        "소재",
+        "있어요",
+        "차세대",
+        "초박형"
+      ]
+    },
+    {
+      "topic_id": 9,
+      "topic_name": "Topic #9",
+      "summary": "",
+      "words": [
+        "ai",
+        "tv",
+        "삼성전자는",
+        "에이전틱",
+        "ces"
+      ]
+    },
+    {
+      "topic_id": 10,
+      "topic_name": "Topic #10",
+      "summary": "",
+      "words": [
+        "반도체",
+        "ai",
+        "메모리",
+        "중국",
+        "스마트폰"
+      ]
+    }
+  ],
+  "evidence": {}
+}
