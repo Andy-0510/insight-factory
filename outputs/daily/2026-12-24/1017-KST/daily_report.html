@@ -1,0 +1,847 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Briefing (2026-12-24)</title>
+    <style>
+        /* CSS 스타일은 제공해주신 내용과 동일하게 유지합니다. */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            background-color: #f5f7fa;
+            padding: 20px;
+            line-height: 1.6;
+        }
+        .email-container {
+            max-width: 100%; /* 960px -> 100%로 변경 */
+            margin: 0 auto;
+            background: #ffffff;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+        .header {
+            background: linear-gradient(135deg, #1a2332 0%, #2d3e50 100%);
+            padding: 32px 40px;
+            color: #ffffff;
+        }
+        .header-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 16px;
+        }
+        .logo {
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: 2px;
+            color: #0066ff; /* 로고 색상 유지 또는 변경 가능 */
+            text-transform: uppercase;
+        }
+        .date {
+            font-size: 13px;
+            color: #a0aec0;
+        }
+        .title {
+            font-size: 28px;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+        .subtitle {
+            font-size: 14px;
+            color: #cbd5e0;
+        }
+        .content {
+            padding: 40px;
+        }
+        .section {
+            margin-bottom: 40px;
+        }
+        .section-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+            padding-bottom: 12px;
+            border-bottom: 2px solid #e2e8f0;
+        }
+        .section-number {
+            width: 32px;
+            height: 32px;
+            background: #0066ff;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 14px;
+            margin-right: 12px;
+        }
+        .section-title {
+            font-size: 18px;
+            font-weight: 700;
+            color: #1a2332;
+        }
+        .section-subtitle { 
+            font-size: 14px;
+            color: #718096;
+            margin-left: auto;
+        }
+        /* 그래프 이미지를 위한 스타일 추가 (선택 사항) */
+        img.report-graph {
+            max-width: 100%;
+            height: auto;
+            border: 1px solid #e2e8f0;
+            margin-top: 10px;
+            margin-bottom: 20px;
+            display: block; /* 가운데 정렬 등을 위해 block으로 설정 */
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .metric-box {
+            background: #f7fafc;
+            border-left: 4px solid #0066ff;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 4px;
+        }
+        .metric-row {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 12px;
+            align-items: baseline; /* 값과 레이블 정렬 */
+        }
+        .metric-label {
+            font-size: 13px;
+            color: #718096;
+            font-weight: 500;
+        }
+        .metric-value {
+            font-size: 24px;
+            font-weight: 700;
+            color: #1a2332;
+        }
+        .metric-change {
+            font-size: 14px;
+            font-weight: 600;
+            margin-left: 8px;
+        }
+        .change-up { color: #38a169; } /* 초록색으로 변경 */
+        .change-down { color: #e53e3e; } /* 빨간색으로 변경 */
+        .change-neutral { color: #718096; }
+        .spike-alert {
+            background: #fff5e6;
+            border: 1px solid #ff9500; /* 테두리 약간 얇게 */
+            border-left: 4px solid #ff9500; /* 왼쪽 강조 */
+            border-radius: 6px;
+            padding: 16px;
+            margin-top: 12px;
+            display: flex;
+            align-items: flex-start;
+        }
+        .alert-icon {
+            font-size: 20px;
+            margin-right: 12px;
+            color: #ff9500; /* 아이콘 색상 */
+        }
+        .alert-text {
+            font-size: 14px;
+            color: #744210;
+            line-height: 1.5;
+        }
+        .topic-card {
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 16px;
+        }
+        .topic-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 12px;
+        }
+        .topic-rank {
+            background: #0066ff;
+            color: white;
+            min-width: 28px; /* 최소 너비 보장 */
+            height: 28px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 14px;
+            padding: 0 4px; /* 내용 길어질 경우 대비 */
+        }
+        .topic-name {
+            font-size: 16px;
+            font-weight: 700;
+            color: #1a2332;
+            flex: 1;
+            margin-left: 12px;
+        }
+        .topic-score {
+            font-size: 13px;
+            color: #718096;
+            background: #f7fafc;
+            padding: 4px 12px;
+            border-radius: 12px;
+        }
+        .topic-description {
+            font-size: 14px;
+            color: #4a5568;
+            margin-bottom: 16px;
+            line-height: 1.6;
+        }
+        .action-block {
+            background: #f7fafc;
+            border-radius: 6px;
+            padding: 16px;
+            margin-top: 12px;
+        }
+        .action-item { margin-bottom: 12px; }
+        .action-item:last-child { margin-bottom: 0; }
+        .action-label {
+            font-size: 12px;
+            font-weight: 700;
+            color: #0066ff;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 4px;
+        }
+        .action-text {
+            font-size: 13px;
+            color: #2d3748;
+            line-height: 1.5;
+        }
+        .event-item {
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-left: 4px solid #00b8a9;
+            border-radius: 6px;
+            padding: 16px;
+            margin-bottom: 12px;
+        }
+        .event-meta {
+            display: flex;
+            align-items: center;
+            margin-bottom: 8px;
+            font-size: 12px;
+            color: #718096;
+        }
+        .event-type {
+            background: #00b8a9;
+            color: white;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-weight: 600;
+            margin-right: 8px;
+            text-transform: uppercase; /* 이벤트 타입 대문자 */
+        }
+        .event-company {
+            font-weight: 600;
+            color: #1a2332;
+        }
+        .event-title {
+            font-size: 14px;
+            font-weight: 600;
+            color: #1a2332;
+            margin-bottom: 8px;
+        }
+        .event-impact {
+            font-size: 13px;
+            color: #4a5568;
+            line-height: 1.5;
+        }
+        .article-link {
+            display: block;
+            background: #f7fafc;
+            border-left: 3px solid #0066ff;
+            padding: 12px 16px;
+            margin-bottom: 12px;
+            text-decoration: none;
+            color: inherit;
+            border-radius: 4px;
+            transition: all 0.2s;
+        }
+        .article-link:hover {
+            background: #edf2f7;
+            border-left-color: #00b8a9;
+        }
+        .article-title {
+            font-size: 14px;
+            font-weight: 600;
+            color: #1a2332;
+            margin-bottom: 4px;
+        }
+        /* 기사 요약 스타일 추가 */
+        .article-summary {
+            font-size: 13px;
+            color: #4a5568;
+            margin-top: 8px;
+            padding-left: 10px;
+            border-left: 2px solid #cbd5e0;
+        }
+        .article-meta {
+            font-size: 12px;
+            color: #718096;
+        }
+        .footer {
+            background: #f7fafc;
+            padding: 24px 40px;
+            text-align: center;
+            font-size: 12px;
+            color: #718096;
+            border-top: 1px solid #e2e8f0;
+        }
+        .footer-links { margin-top: 12px; }
+        .footer-link {
+            color: #0066ff;
+            text-decoration: none;
+            margin: 0 8px;
+        }
+
+        /* --- ▼▼▼ Spike Action Item CSS ▼▼▼ --- */
+        .alert-action-list {
+            margin-top: 12px;
+            padding-top: 12px;
+            border-top: 1px solid #ffc966; /* 주황색 구분선 */
+            list-style-type: none; /* 기본 불릿 제거 */
+            padding-left: 0;
+        }
+        .alert-action-item {
+            font-size: 13px;
+            font-weight: 600;
+            color: #744210; /* 어두운 주황색 계열 텍스트 */
+            position: relative;
+            padding-left: 20px; /* 아이콘을 위한 공간 */
+            margin-bottom: 6px;
+        }
+        .alert-action-item::before {
+            content: '➡️'; /* 액션 아이콘 */
+            position: absolute;
+            left: 0;
+            top: 0;
+            color: #ff9500; /* 아이콘 색상 */
+        }
+        .action-label-interpretation {
+            font-size: 12px;
+            font-weight: 700;
+            color: #0066ff; /* 테마 파란색 */
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 4px;
+        }
+        .action-text-interpretation {
+            font-size: 13px;
+            color: #0066ff; /* 테마 파란색 */
+            font-weight: 600; /* 굵게 */
+            line-height: 1.5;
+        }
+        /* --- ▼▼▼ 2xN Grid CSS (신호용) ▼▼▼ --- */
+        .signal-grid-2col {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 24px;
+            margin-top: 24px;
+            align-items: start;
+        }
+        /* 화면이 600px보다 작아지면 1줄로 변경 */
+        @media (max-width: 600px) {
+            .signal-grid-2col { grid-template-columns: 1fr; }
+        }
+        /* --- ▼▼▼ Event Fact Summary CSS ▼▼▼ --- */
+        .event-fact-summary {
+            font-size: 13px;
+            color: #4a5568;
+            line-height: 1.5;
+            margin-top: 10px;
+            padding-left: 10px;
+            border-left: 2px solid #cbd5e0;
+        }
+        .section-support {
+            font-size: 14px;
+            color: #535a64;
+            margin-top: 8px;
+            padding-left: 10px;
+            border-left: 2px solid #cbd5e0;
+        }
+        /* --- ▲▲▲ CSS 추가 완료 ▲▲▲ --- */
+    </style>
+</head>
+<body>
+    <div class="email-container">
+        <div class="header">
+            <div class="header-top">
+                <div class="logo">Insight Factory</div>
+                <div class="date">2026.12.24 (목)</div>
+            </div>
+            <div class="title">Daily Briefing</div>
+            <div class="subtitle">오늘의 시장 트렌드 한눈에 보기</div>
+        </div>
+
+        <div class="content">
+            <div class="section">
+                <div class="section-header">
+                    <div class="section-number">1</div>
+                    <div class="section-title">시장 활동 지표</div>
+                    <div class="section-subtitle">기사량 추세 & 이상 징후 탐지</div>
+                </div>
+                <div class="section-support">
+                시장의 '전체 기사량'이 평소보다 비정상적으로 급증했는지(Spike)를 차트로 확인하고, LLM이 분석한 급등의 핵심 원인을 파악할 수 있음
+                </div> <br>
+
+                <img src="fig/timeseries.png" alt="시장 활동량 시계열 그래프" class="report-graph">
+                <div class="section-subtitle">고관여 기사란? 산업 연관 키워드로 수집된 기사들 중 디스플레이 키워드에 가중치를 반영하여 도출된 관련성 높은 기사</div>
+
+                <div class="metric-box">
+                    <div class="metric-row">
+                        <div class="metric-label">수집된 기사 수 (2026-12-23)</div>
+                        <div>
+                            <span class="metric-value">542</span>
+                            <span class="metric-change change-down">-14% WoW</span>
+                        </div>
+                    </div>
+                    <div class="metric-row">
+                        <div class="metric-label">기사량 변동 수준 (7일 이동평균 대비)</div>
+                        <div>
+                            <span class="metric-value">±6.7% 이하</span>
+                        </div>
+                    </div>
+                </div>
+
+                
+            <br><br>
+
+            <div class="section">
+                <div class="section-header">
+                    <div class="section-number">2</div>
+                    <div class="section-title">오늘의 키워드</div>
+                    <div class="section-subtitle">급격한 관심 ↑, 주목해야 할 키워드</div>
+                </div>
+
+                <div class="signal-grid-2col">
+
+                    
+                    <div class="topic-card">
+                        <div class="topic-header">
+                            <div class="topic-rank">1</div>
+                            <div class="topic-name">tv</div>
+                            <div class="topic-score">+6.8σ</div>
+                        </div>
+                        <div class="topic-description">
+                            삼성디스플레이의 5200니트 QD-OLED 기술 공개로 TV 화질 경쟁력 강화 기대감이 급증했습니다.
+                        </div>
+
+                        <div class="action-block">
+                            <div class="action-item">
+                                <div class="action-label">Related Metrics</div>
+                                <div class="action-text">금일 언급량: 55, 전일 대비: +21</div>
+                            </div>
+                            <div class="action-item">
+                                <div class="action-label">Interpretation</div>
+                                <div class="action-text">화질 경쟁 심화, 프리미엄 시장 공략</div>
+                            </div>
+                            <div class="action-item">
+                                <div class="action-label">Next Step</div>
+                                <div class="action-text">&#39;tv&#39; 관련 상세 기사 및 경쟁사 반응 모니터링</div>
+                            </div>
+                        </div>
+                    </div>
+                        
+                    <div class="topic-card">
+                        <div class="topic-header">
+                            <div class="topic-rank">2</div>
+                            <div class="topic-name">삼성전자</div>
+                            <div class="topic-score">+6.0σ</div>
+                        </div>
+                        <div class="topic-description">
+                            CES 2027에서 선보일 휴머노이드 로봇 및 AI 기반 TV 혁신 공개가 핵심 동인입니다.
+                        </div>
+
+                        <div class="action-block">
+                            <div class="action-item">
+                                <div class="action-label">Related Metrics</div>
+                                <div class="action-text">금일 언급량: 64, 전일 대비: +21</div>
+                            </div>
+                            <div class="action-item">
+                                <div class="action-label">Interpretation</div>
+                                <div class="action-text">AI TV, 로봇 기술 발전 시사</div>
+                            </div>
+                            <div class="action-item">
+                                <div class="action-label">Next Step</div>
+                                <div class="action-text">핵심 토픽 &#39;Foldable_Display_Topic&#39; 관련 신호입니다. 3번 섹션(키워드 감성분석)에서 해당 토픽의 감성 변동을 교차 확인하세요.</div>
+                            </div>
+                        </div>
+                    </div>
+                        
+                    <div class="topic-card">
+                        <div class="topic-header">
+                            <div class="topic-rank">3</div>
+                            <div class="topic-name">삼성디스플레이</div>
+                            <div class="topic-score">+4.9σ</div>
+                        </div>
+                        <div class="topic-description">
+                            삼성디스플레이가 CES 2027서 5200니트 QD-OLED를 공개하며 프리미엄 TV 시장 공략에 나섰기 때문입니다.
+                        </div>
+
+                        <div class="action-block">
+                            <div class="action-item">
+                                <div class="action-label">Related Metrics</div>
+                                <div class="action-text">금일 언급량: 30, 전일 대비: +16</div>
+                            </div>
+                            <div class="action-item">
+                                <div class="action-label">Interpretation</div>
+                                <div class="action-text">기술력 과시, 시장 선점</div>
+                            </div>
+                            <div class="action-item">
+                                <div class="action-label">Next Step</div>
+                                <div class="action-text">주요 기업 &#39;삼성디스플레이&#39;의 이벤트가 감지되었습니다. 4번 섹션(주요 기업 EVENTS)에서 상세 내용을 확인하세요.</div>
+                            </div>
+                        </div>
+                    </div>
+                        
+                    <div class="topic-card">
+                        <div class="topic-header">
+                            <div class="topic-rank">4</div>
+                            <div class="topic-name">hp</div>
+                            <div class="topic-score">+2.8σ</div>
+                        </div>
+                        <div class="topic-description">
+                            HP가 초경량 OLED AI 노트북 &#39;옴니북 5 에어&#39;를 국내 출시하며 신제품 주목도를 높였습니다.
+                        </div>
+
+                        <div class="action-block">
+                            <div class="action-item">
+                                <div class="action-label">Related Metrics</div>
+                                <div class="action-text">금일 언급량: 10, 전일 대비: +9</div>
+                            </div>
+                            <div class="action-item">
+                                <div class="action-label">Interpretation</div>
+                                <div class="action-text">OLED 수요 증가 기대</div>
+                            </div>
+                            <div class="action-item">
+                                <div class="action-label">Next Step</div>
+                                <div class="action-text">&#39;hp&#39; 관련 상세 기사 및 경쟁사 반응 모니터링</div>
+                            </div>
+                        </div>
+                    </div>
+                         </div>
+                    </div>
+
+            <div class="section">
+                <div class="section-header">
+                    <div class="section-number">3</div>
+                    <div class="section-title">실시간 Risk 키워드</div>
+                    <div class="section-subtitle">경계해야 할 시그널 탐지</div>                    
+                </div>
+                <div class="section-support">
+                특정 토픽의 부정 감성 점수가 급등할 때 이를 즉시 탐지하고, "근거 기사" 링크를 통해 리스크의 실체를 빠르게 파악할 수 있음
+                </div> <br>
+                
+                
+                    
+                    <div class="topic-card" style="border-left: 4px solid #e53e3e;"> 
+                        <div class="topic-header">
+                            <div class="topic-rank" style="background-color: #e53e3e;">!</div>
+                            <div class="topic-name">Automotive_Display_Topic</div> 
+                            <div class="topic-score" style="color: #e53e3e;">하락폭: 0.03</div>
+                        </div>
+                        <div class="topic-description">
+                            <ul><li>AI 분석 실패 (ResourceExhausted)</li></ul> 
+                        </div>
+                        <div class="action-block">
+                            <div class="action-item">
+                                <div class="action-label">Current Status</div>
+                                <div class="action-text">오늘 점수: 0.50, 7일 평균: 0.53</div>
+                            </div>
+                            <div class="action-item">
+                                <div class="action-label">Key Evidence Article (Most Negative)</div>
+                                <div class="action-text">
+                                    <a href="https://www.joongang.co.kr/article/25490186" target="_blank" style="color: #2d3748; text-decoration: underline;">
+                                        [Biz-inside,China] 中 이우 스마트 제품 구역, 해외 바이어 발길...로봇...
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="topic-card" style="border-left: 4px solid #e53e3e;"> 
+                        <div class="topic-header">
+                            <div class="topic-rank" style="background-color: #e53e3e;">!</div>
+                            <div class="topic-name">**차세대 디스플레이 부품 기술**</div> 
+                            <div class="topic-score" style="color: #e53e3e;">하락폭: 0.01</div>
+                        </div>
+                        <div class="topic-description">
+                            <ul>     <li>         **경쟁 심화 및 기술 표준화 불확실성:** 루멘스바이오스가 100만 니트의 초고휘도 마이크로LED 기술을 개발하고, 글로벌테크놀로지가 차량용 스마트글래스에 적용 가능한 초소형 패키지 기술을 선보이는 등 차세대 디스플레이 부품 기술 분야의 경쟁이 더욱 치열해지고 있습니다. 특히, 높은 휘도의 마이크로LED 기술이 AI 스마트글라스 등 특정 응용 분야에서 빠르게 상용화될 가능성이 제기되면서, 기존 디스플레이 제조 기업들은 급변하는 기술 트렌드에 대응하고 표준화된 기술 확보에 대한 압박감을 느낄 수 있습니다. 이는 투자 및 R&D 방향 설정에 대한 불확실성을 증가시켜 감성 점수 하락의 주요 원인으로 작용할 수 있습니다.     </li>     <li>         **신규 기술의 기존 생태계 잠식 우려:** 100만 니트 수준의 초고휘도 마이크로LED 기술이 AI 스마트글라스와 같이 새로운 시장을 창출할 가능성이 제시됨에 따라, 이는 기존의 LCD, OLED 디스플레이 제조 기업들에게는 새로운 위협으로 다가올 수 있습니다. 초소형 패키지 기술과 결합된 이러한 고성능 마이크로LED가 특정 고부가가치 시장을 선점하게 된다면, 기존 디스플레이 기술의 시장 점유율이 잠식될 가능성을 배제할 수 없습니다. 이러한 잠재적인 시장 변화는 디스플레이 제조 기업들의 중장기적인 사업 전략 수정 및 기술 격차 해소 노력에 대한 필요성을 부각시키며 투자 심리에 부정적인 영향을 미칠 수 있습니다.     </li> </ul> 
+                        </div>
+                        <div class="action-block">
+                            <div class="action-item">
+                                <div class="action-label">Current Status</div>
+                                <div class="action-text">오늘 점수: 0.50, 7일 평균: 0.51</div>
+                            </div>
+                            <div class="action-item">
+                                <div class="action-label">Key Evidence Article (Most Negative)</div>
+                                <div class="action-text">
+                                    <a href="https://dealsite.co.kr/articles/175176" target="_blank" style="color: #2d3748; text-decoration: underline;">
+                                        루멘스바이오스, &#39;초고휘도  마이크로LED &#39; 개발 완료
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                
+            </div>
+
+
+            <div class="section">
+                <div class="section-header">
+                    <div class="section-number">4</div>
+                    <div class="section-title">주요 이벤트 모니터링</div>
+                    <div class="section-subtitle">실시간 산업 동향 파악을 위한 주요 활동</div>
+                </div>
+                <div class="section-support">
+                최근 발생한 주요 기업들의 신제품 출시, 투자 등 주요 이벤트를 제공하여 매일 경쟁사 동향을 확인할 수 있음
+                </div> <br>
+
+                
+                <div class="event-item" style="border-left-color: #3b82f6;">
+                    <div class="event-meta">
+                        <span class="event-type" style="background-color: #3b82f6;">LAUNCH</span>
+                        <span> · 2026-12-24</span>
+                    </div>
+
+                    <div class="event-title">
+                        <a href="https://www.wikitree.co.kr/articles/1185918" target="_blank" style="color: inherit; text-decoration: none;">
+                            삼성디스플레이, QD-OLED 83형 신제품 5200니트 밝기 구현
+                        </a>
+                    </div>
+
+                    <div class="event-fact-summary">
+                        삼성디스플레이가 나노갭 구조를 적용한 83형 QD-OLED 패널을 선보이며 최대 5200니트의 밝기를 달성했습니다. 이는 기존 대비 16% 향상된 밝기로, 더욱 생생하고 몰입감 있는 화질을 제공할 것으로 기대됩니다.
+                    </div>
+
+                    
+                    <div class="action-block">
+
+                        
+                        <div class="action-item">
+                            <div class="action-label">Impact</div>
+                            <div class="action-text">이번 삼성디스플레이의 기술 발전은 OLED 패널의 휘도 경쟁을 심화시키고, 프리미엄 TV 시장에서 QD-OLED의 채택을 가속화하여 전체 디스플레이 시장의 기술 상향 평준화를 유도할 것입니다.</div>
+                        </div>
+                        
+
+                        
+                        <div class="action-item">
+                            <div class="action-label">Next Step</div>
+                            <div class="action-text">경쟁사들은 OLED 패널의 휘도 및 화질 기술 개발에 대한 투자를 확대하고, 차별화된 기술 경쟁력을 확보하기 위한 로드맵을 재검토해야 합니다.</div>
+                        </div>
+                        
+                    </div>
+                    
+                </div>
+                
+                <div class="event-item" style="border-left-color: #6366f1;">
+                    <div class="event-meta">
+                        <span class="event-type" style="background-color: #6366f1;">CERT</span>
+                        <span> · 2026-12-24</span>
+                    </div>
+
+                    <div class="event-title">
+                        <a href="https://www.wikitree.co.kr/articles/1185934" target="_blank" style="color: inherit; text-decoration: none;">
+                            아이패드 에어 OLED 패널 750만 장 주문, BOE 200~250만 장 확보
+                        </a>
+                    </div>
+
+                    <div class="event-fact-summary">
+                        새로운 아이패드 에어에 OLED 패널이 탑재될 예정이며, 총 750만 장의 주문 중 BOE가 200만~250만 장을 확보했습니다.
+                    </div>
+
+                    
+                    <div class="action-block">
+
+                        
+                        <div class="action-item">
+                            <div class="action-label">Impact</div>
+                            <div class="action-text">아이패드 에어의 OLED 패널 채택 확대는 관련 부품 공급망의 재편과 OLED 기술의 시장 점유율 확대를 가속화할 것입니다.</div>
+                        </div>
+                        
+
+                        
+                        <div class="action-item">
+                            <div class="action-label">Next Step</div>
+                            <div class="action-text">경쟁사들은 BOE의 OLED 패널 공급 확대에 대응하여 자체 기술력 강화 및 생산 능력 확보를 통해 시장 점유율 유지 및 확대를 위한 전략 수립을 고려해야 합니다.</div>
+                        </div>
+                        
+                    </div>
+                    
+                </div>
+                
+                <div class="event-item" style="border-left-color: #6366f1;">
+                    <div class="event-meta">
+                        <span class="event-type" style="background-color: #6366f1;">CERT</span>
+                        <span> · 2026-12-24</span>
+                    </div>
+
+                    <div class="event-title">
+                        <a href="https://www.newscj.com/news/articleView.html?idxno=3459935" target="_blank" style="color: inherit; text-decoration: none;">
+                            CES 2027, 피지컬 AI 양산 및 수익성 검증 시작
+                        </a>
+                    </div>
+
+                    <div class="event-fact-summary">
+                        CES 2027에서는 &#39;피지컬 AI&#39;의 본격적인 양산과 수익성 검증이 핵심 이슈로 떠올랐다. 이는 AI 기술이 물리적인 형태로 구현되어 실제 시장에서 경쟁력을 갖출 수 있을지에 대한 시험대가 될 전망이다.
+                    </div>
+
+                    
+                    <div class="action-block">
+
+                        
+                        <div class="action-item">
+                            <div class="action-label">Impact</div>
+                            <div class="action-text">피지컬 AI의 성공적인 양산 및 수익성 확보는 향후 스마트 디스플레이, 웨어러블 기기 등 AI가 내재화된 디스플레이 제품의 수요 증대로 이어져 시장 판도를 바꿀 잠재력을 지닌다.</div>
+                        </div>
+                        
+
+                        
+                        <div class="action-item">
+                            <div class="action-label">Next Step</div>
+                            <div class="action-text">디스플레이 제조 기업은 피지컬 AI와 통합될 수 있는 고성능, 저전력, 유연성 있는 디스플레이 기술 개발 및 관련 융합 솔루션 확보에 선제적으로 나서야 한다.</div>
+                        </div>
+                        
+                    </div>
+                    
+                </div>
+                
+                <div class="event-item" style="border-left-color: #10b981;">
+                    <div class="event-meta">
+                        <span class="event-type" style="background-color: #10b981;">INVEST</span>
+                        <span> · 2026-12-23</span>
+                    </div>
+
+                    <div class="event-title">
+                        <a href="https://www.hankyung.com/article/2026122387511" target="_blank" style="color: inherit; text-decoration: none;">
+                            중국, 한국 디스플레이 시장 맹추격…투자 확대
+                        </a>
+                    </div>
+
+                    <div class="event-fact-summary">
+                        중국 기업들이 한국 디스플레이 시장의 주요 사업자들을 대상으로 공격적인 투자를 단행하며 점유율 확대에 나서고 있습니다. 특히 한국이 강점을 가진 분야에 집중적으로 투자하고 있는 것으로 파악됩니다.
+                    </div>
+
+                    
+                    <div class="action-block">
+
+                        
+                        <div class="action-item">
+                            <div class="action-label">Impact</div>
+                            <div class="action-text">중국 기업들의 적극적인 투자는 디스플레이 시장 내 경쟁 심화를 야기하고, 한국 기업들의 시장 지배력 유지에 위협이 될 수 있습니다.</div>
+                        </div>
+                        
+
+                        
+                        <div class="action-item">
+                            <div class="action-label">Next Step</div>
+                            <div class="action-text">경쟁 우위를 유지하기 위해 차세대 기술 개발 및 고부가가치 제품 포트폴리오 강화에 집중해야 합니다.</div>
+                        </div>
+                        
+                    </div>
+                    
+                </div>
+                
+                <div class="event-item" style="border-left-color: #10b981;">
+                    <div class="event-meta">
+                        <span class="event-type" style="background-color: #10b981;">INVEST</span>
+                        <span> · 2026-12-23</span>
+                    </div>
+
+                    <div class="event-title">
+                        <a href="https://www.thelec.kr/news/articleView.html?idxno=67299" target="_blank" style="color: inherit; text-decoration: none;">
+                            비전옥스, 8.6세대 OLED 첫 고객사 확보 및 출하 시작
+                        </a>
+                    </div>
+
+                    <div class="event-fact-summary">
+                        중국의 디스플레이 제조사 비전옥스(Visionox)가 8.6세대 OLED 패널의 첫 고객사를 확보하고 이달부터 출하를 시작했습니다. 이는 해당 세대 OLED 패널 시장에 본격적으로 진입했음을 의미합니다.
+                    </div>
+
+                    
+                    <div class="action-block">
+
+                        
+                        <div class="action-item">
+                            <div class="action-label">Impact</div>
+                            <div class="action-text">비전옥스의 8.6세대 OLED 패널 출하는 중소형 OLED 시장의 경쟁 심화를 야기하고, 관련 소재 및 장비 시장에도 새로운 수요를 창출할 것으로 예상됩니다.</div>
+                        </div>
+                        
+
+                        
+                        <div class="action-item">
+                            <div class="action-label">Next Step</div>
+                            <div class="action-text">기존 디스플레이 제조 기업은 8.6세대 OLED 기술 경쟁력 강화 및 원가 절감을 통해 시장 점유율을 방어하고, 비전옥스의 고객사 확보 동향을 면밀히 주시해야 합니다.</div>
+                        </div>
+                        
+                    </div>
+                    
+                </div>
+                 </div>
+
+            <div class="section">
+                <div class="section-header">
+                    <div class="section-number">5</div>
+                    <div class="section-title">지금 주목해야 할 뉴스 TOP 3</div>
+                </div>
+
+                
+                <a href="https://www.wolyo.co.kr/news/articleView.html?idxno=322648" class="article-link" target="_blank"> <div class="article-title">
+                        삼성D, 5200니트·83형 QD- OLED  승부수…초대형  OLED  시장 공략
+                    </div>
+                    <div class="article-meta">월요신문 · 2026-12-24</div>
+                    <div class="article-summary">
+                        &gt; 요약 모델 초기화 실패. </div>
+                </a>
+                
+                <a href="https://www.newscj.com/news/articleView.html?idxno=3459935" class="article-link" target="_blank"> <div class="article-title">
+                        [경제인사이드] CES 2027 &#39;피지컬 AI&#39; 양산·수익성 검증대에 오르다
+                    </div>
+                    <div class="article-meta">여론조사에 강한 신문- 천지일보 · 2026-12-24</div>
+                    <div class="article-summary">
+                        &gt; 요약 모델 초기화 실패. </div>
+                </a>
+                
+                <a href="https://www.kmib.co.kr/article/20261223502024" class="article-link" target="_blank"> <div class="article-title">
+                        삼성D·LGD, CES서 초대형  OLED  ‘밝기’ 격돌
+                    </div>
+                    <div class="article-meta">국민일보 · 2026-12-24</div>
+                    <div class="article-summary">
+                        &gt; 요약 모델 초기화 실패. </div>
+                </a>
+                
+            </div>
+        </div>
+
+        <div class="footer">
+            <div>
+                “이 보고서는 AI 기반 트렌드 분석 시스템을 통해 작성되었습니다.”<br>
+                문의:  thecki85@gmail.com | 010.5353.1145 <br>
+                - Business Development Team -
+            </div>
+            <!--
+            <div class="footer-links">
+                <a href="#" class="footer-link">대시보드 보기</a> |
+                <a href="#" class="footer-link">설정 변경</a> |
+                <a href="#" class="footer-link">수신거부</a>
+            </div>
+            -->
+        </div>
+    </div>
+</body>
+</html>
