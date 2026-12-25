@@ -1,0 +1,138 @@
+{
+  "summary": "(요약 생성 실패: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 10, model: gemini-2.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 58.66845482s. [links {\n  description: \"Learn more about Gemini API quotas\"\n  url: \"https://aistudio.google.com/docs/rate-limits\"\n}\n, violations {\n  description: \"Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\"\n  quota_metric: \"generativelanguage.googleapis.com/generate_content_free_tier_requests\"\n  quota_id: \"GenerateRequestsPerMinutePerProjectPerModel-FreeTier\"\n  quota_dimensions {\n    key: \"model\"\n    value: \"gemini-2.5-flash-lite\"\n  }\n  quota_dimensions {\n    key: \"location\"\n    value: \"global\"\n  }\n  quota_value: 10\n}\n, retry_delay {\n  seconds: 58\n}\n]) 키워드와 토픽 기반으로 우선 과제를 정리하세요.",
+  "top_topics": [
+    {
+      "topic_id": 0,
+      "topic_name": "AI 기술 사업",
+      "summary": "AI, 로봇, 영상, 카메라, 디스플레이, 반도체, 소프트웨어, 서비스 등 다양한 기술 분야에서의 사업 및 제품, 서비스 개발 동향을 다룹니다. 특히 삼성, 미국 기업들의 신제품, 차량용 기술, 실제 적용 사례에 주목합니다.",
+      "words": [
+        "ai",
+        "사업",
+        "로봇",
+        "영상",
+        "직접"
+      ]
+    },
+    {
+      "topic_id": 1,
+      "topic_name": "QD-OLED 기술 동향",
+      "summary": "삼성디스플레이와 LG가 CES 2027에서 선보일 QD-OLED 패널 기술 기반의 프리미엄 TV, 모니터 등 초대형 디스플레이 신제품 출시와 AI 기술 접목 동향을 다룹니다.",
+      "words": [
+        "oled",
+        "ai",
+        "tv",
+        "qd",
+        "ces"
+      ]
+    },
+    {
+      "topic_id": 2,
+      "topic_name": "반도체 실적 전망",
+      "summary": "미국, 중국 등 글로벌 경기 상황과 AI, 스마트폰 등 수요 변화에 따른 삼성전자 등 주요 반도체 기업의 3분기 실적 및 하반기 투자 전망을 다룹니다.",
+      "words": [
+        "반도체",
+        "메모리",
+        "ai",
+        "스마트폰",
+        "삼성전자"
+      ]
+    },
+    {
+      "topic_id": 3,
+      "topic_name": "LG 그램 AI 노트북",
+      "summary": "LG전자가 AI 기능을 강화한 16형 LG 그램 프로 노트북 출시를 발표했으며, 1kg대의 가벼운 무게와 뛰어난 화면 성능을 특징으로 합니다. 2027년형 모델에 대한 언급도 포함되어 있습니다.",
+      "words": [
+        "그램",
+        "lg",
+        "ai",
+        "lg 그램",
+        "노트북"
+      ]
+    },
+    {
+      "topic_id": 4,
+      "topic_name": "차세대 반도체 기술",
+      "summary": "KAIST 교수가 차세대 반도체 소재 기술 개발 사업단으로 선정되어 국가 연구개발 사업을 통해 페로브스카이트 기반 시스템반도체 소재 기술 개발 및 사업화를 추진합니다.",
+      "words": [
+        "교수",
+        "소재",
+        "차세대",
+        "연구",
+        "반도체"
+      ]
+    },
+    {
+      "topic_id": 5,
+      "topic_name": "Topic #5",
+      "summary": "(LLM 해석 실패)",
+      "words": [
+        "하이브리드",
+        "주행",
+        "렉스턴",
+        "kgm",
+        "suv"
+      ]
+    },
+    {
+      "topic_id": 6,
+      "topic_name": "Topic #6",
+      "summary": "(LLM 해석 실패)",
+      "words": [
+        "크리스마스",
+        "연말",
+        "게임",
+        "이벤트",
+        "오는"
+      ]
+    },
+    {
+      "topic_id": 7,
+      "topic_name": "AI 의료 기술",
+      "summary": "AI, 로봇, 안경, 수술 등 다양한 기술을 활용하여 환자에게 최적화된 의료 서비스를 제공하는 내용입니다.",
+      "words": [
+        "ai",
+        "수술",
+        "kt",
+        "기능을",
+        "가장"
+      ]
+    },
+    {
+      "topic_id": 8,
+      "topic_name": "Topic #8",
+      "summary": "(LLM 해석 실패)",
+      "words": [
+        "특허",
+        "징역",
+        "중국",
+        "벌금",
+        "미국"
+      ]
+    },
+    {
+      "topic_id": 9,
+      "topic_name": "스마트빌딩 운영",
+      "summary": "삼성전자가 스마트빌딩 운영 효율화를 위해 스마트싱스 프로를 활용하여 스마트스코어 플래티넘 등급을 취득하고, 건물 설비 및 회의실 제어를 통합하는 내용을 다룹니다.",
+      "words": [
+        "스마트빌딩",
+        "운영",
+        "플래티넘",
+        "인증",
+        "캠퍼스"
+      ]
+    },
+    {
+      "topic_id": 10,
+      "topic_name": "아산 삼성 투자",
+      "summary": "삼성전자 아산 투자와 지역 경제 활성화, 일자리 창출 관련 내용입니다.",
+      "words": [
+        "지역",
+        "투자",
+        "공사",
+        "인력",
+        "지역경제"
+      ]
+    }
+  ],
+  "evidence": {}
+}
