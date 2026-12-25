@@ -1,0 +1,90 @@
+{
+  "summary": "일간 실행에서는 LLM 요약이 생성되지 않습니다.",
+  "top_topics": [
+    {
+      "topic_id": 0,
+      "topic_name": "Topic #0",
+      "summary": "",
+      "words": [
+        "ai",
+        "tv",
+        "kt",
+        "로봇",
+        "기술을"
+      ]
+    },
+    {
+      "topic_id": 1,
+      "topic_name": "Topic #1",
+      "summary": "",
+      "words": [
+        "벌금",
+        "중국",
+        "특허",
+        "lg디스플레이",
+        "혐의로"
+      ]
+    },
+    {
+      "topic_id": 2,
+      "topic_name": "Topic #2",
+      "summary": "",
+      "words": [
+        "교수",
+        "연구",
+        "교수는",
+        "선정",
+        "차세대"
+      ]
+    },
+    {
+      "topic_id": 3,
+      "topic_name": "Topic #3",
+      "summary": "",
+      "words": [
+        "부품",
+        "반도체",
+        "로봇",
+        "휴머노이드",
+        "실적"
+      ]
+    },
+    {
+      "topic_id": 4,
+      "topic_name": "Topic #4",
+      "summary": "",
+      "words": [
+        "hp",
+        "노트북",
+        "옴니북",
+        "에어",
+        "옴니북 에어"
+      ]
+    },
+    {
+      "topic_id": 5,
+      "topic_name": "Topic #5",
+      "summary": "",
+      "words": [
+        "oled",
+        "qd",
+        "ai",
+        "채용",
+        "삼성디스플레이는"
+      ]
+    },
+    {
+      "topic_id": 6,
+      "topic_name": "Topic #6",
+      "summary": "",
+      "words": [
+        "ai",
+        "tv",
+        "에이전틱",
+        "삼성전자는",
+        "tv를"
+      ]
+    }
+  ],
+  "evidence": {}
+}
