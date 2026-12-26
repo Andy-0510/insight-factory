@@ -1,0 +1,42 @@
+{
+  "summary": "일간 실행에서는 LLM 요약이 생성되지 않습니다.",
+  "top_topics": [
+    {
+      "topic_id": 0,
+      "topic_name": "Topic #0",
+      "summary": "",
+      "words": [
+        "교수",
+        "연구",
+        "선정",
+        "산업계",
+        "3명"
+      ]
+    },
+    {
+      "topic_id": 1,
+      "topic_name": "Topic #1",
+      "summary": "",
+      "words": [
+        "징역",
+        "벌금",
+        "lg디스플레이",
+        "중국",
+        "혐의로"
+      ]
+    },
+    {
+      "topic_id": 2,
+      "topic_name": "Topic #2",
+      "summary": "",
+      "words": [
+        "ai",
+        "로봇",
+        "oled",
+        "반도체",
+        "실제"
+      ]
+    }
+  ],
+  "evidence": {}
+}
