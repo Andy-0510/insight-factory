@@ -1,5 +1,16 @@
 {
   "daily": {
+    "2026-12-26": [
+      {
+        "time": "0910-KST",
+        "reports": [
+          {
+            "name": "daily_report.html",
+            "path": "outputs/daily/2026-12-26/0910-KST/daily_report.html"
+          }
+        ]
+      }
+    ],
     "2026-12-25": [
       {
         "time": "0938-KST",
