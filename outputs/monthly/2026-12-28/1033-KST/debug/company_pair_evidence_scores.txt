@@ -1,0 +1,82 @@
+--- Top 10 Company Pairs Evidence Scoring Debug Log (Sentence-Based) ---
+Generated at: 2026-12-28T01:32:25.947002Z
+
+================================================================================
+Rank #1: sk하이닉스|삼성전자 (Total Sentences: 1149, Type: partnership)
+Top 3 Evidence Links (HTML formatted):
+---------------------
+<a href="http://www.4th.kr/news/articleView.html?idxno=2123526" target="_blank" style="font-weight:600; color:#065f46;">호남 반도체 클러스터 '속도전'…6.3GW 전력망 구축 본격화</a>
+<a href="http://www.inews24.com/view/9991514" target="_blank" style="font-weight:600; color:#065f46;">美만이 아니다…42개국 협의체도 첨단 메모리·후공정 수출통제 논의</a>
+<a href="https://www.news2day.co.kr/article/20261223500056" target="_blank" style="font-weight:600; color:#065f46;">[N2 모닝 경제 브리핑-12월 24일] 美 증시, 반도체주 반등에 3대 지수 동...</a>
+
+================================================================================
+Rank #2: lg전자|삼성전자 (Total Sentences: 818, Type: rivalry)
+Top 3 Evidence Links (HTML formatted):
+---------------------
+<a href="https://www.hankookilbo.com/news/article/A2026120416070001114?did=NA" target="_blank" style="font-weight:600; color:#c41e3a;">TCL·하이센스TV 출하량 삼성·LG 또 넘었다... "프리미엄으로 맞선다"</a>
+<a href="https://www.pinpointnews.co.kr/news/articleView.html?idxno=511923" target="_blank" style="font-weight:600; color:#c41e3a;">中 BOE에 손 내미는 삼성· LG 전자...커져만 가는 중국  디스플레이  의존도</a>
+<a href="http://www.choicenews.co.kr/news/articleView.html?idxno=173907" target="_blank" style="font-weight:600; color:#c41e3a;">LG전자, 3분기 프리미엄 TV 시장 성장 주도...비결은?</a>
+
+================================================================================
+Rank #3: 삼성전자|애플 (Total Sentences: 368, Type: rivalry)
+Top 3 Evidence Links (HTML formatted):
+---------------------
+<a href="https://www.businesspost.co.kr/BP?command=article_view&num=451692" target="_blank" style="font-weight:600; color:#c41e3a;">[Who Is ?] 노태문 삼성전자 대표이사 사장</a>
+<a href="https://www.businesspost.co.kr/BP?command=article_view&num=451692" target="_blank" style="font-weight:600; color:#c41e3a;">[Who Is ?] 노태문 삼성전자 대표이사 사장</a>
+<a href="https://www.businesspost.co.kr/BP?command=article_view&num=451692" target="_blank" style="font-weight:600; color:#c41e3a;">[Who Is ?] 노태문 삼성전자 대표이사 사장</a>
+
+================================================================================
+Rank #4: 구글|삼성전자 (Total Sentences: 317, Type: partnership)
+Top 3 Evidence Links (HTML formatted):
+---------------------
+<a href="https://www.mk.co.kr/article/12232521" target="_blank" style="font-weight:600; color:#065f46;">[단독] 이재용 회장 장녀 이원주씨 실리콘밸리 구글 본사 입사</a>
+<a href="https://www.mk.co.kr/article/12232521" target="_blank" style="font-weight:600; color:#065f46;">[단독] 이재용 회장 장녀 이원주씨 실리콘밸리 구글 본사 입사</a>
+<a href="https://www.businesspost.co.kr/BP?command=article_view&num=451692" target="_blank" style="font-weight:600; color:#065f46;">[Who Is ?] 노태문 삼성전자 대표이사 사장</a>
+
+================================================================================
+Rank #5: 구글|애플 (Total Sentences: 279, Type: rivalry)
+Top 3 Evidence Links (HTML formatted):
+---------------------
+<a href="https://www.financialpost.co.kr/news/articleView.html?idxno=308860" target="_blank" style="font-weight:600; color:#c41e3a;">쿠팡 제재, 미 무역법 301조 빌미 준다…디지털플랫폼 규제 통상 '역풍 ...</a>
+<a href="http://www.choicenews.co.kr/news/articleView.html?idxno=173578" target="_blank" style="font-weight:600; color:#c41e3a;">영업비밀 소송 맞불…이번엔 오픈AI가  애플  때렸다</a>
+<a href="https://it.chosun.com/news/articleView.html?idxno=3000000001795" target="_blank" style="font-weight:600; color:#c41e3a;">삼성 경쟁자는 메타뿐?…中 AI 안경 공세 거세져</a>
+
+================================================================================
+Rank #6: 삼성디스플레이|삼성전자 (Total Sentences: 252, Type: partnership)
+Top 3 Evidence Links (HTML formatted):
+---------------------
+<a href="https://zdnet.co.kr/view/?no=20261205232938" target="_blank" style="font-weight:600; color:#065f46;">' OLED  소재업체' 에스켐, 3분기 반도체 공정 첨가제 매출 첫 발생</a>
+<a href="https://www.kpinews.kr/newsView/1065593937420973" target="_blank" style="font-weight:600; color:#065f46;">삼성·LG 내년 TV용  LCD  구매 확대 전망…中 패널 의존도는 지속</a>
+<a href="https://www.mk.co.kr/article/12221029" target="_blank" style="font-weight:600; color:#065f46;">협력사 채용까지 지원… 삼성 전자, 국내첫 '동반성장 15년 최우수'</a>
+
+================================================================================
+Rank #7: lg디스플레이|삼성디스플레이 (Total Sentences: 223, Type: rivalry)
+Top 3 Evidence Links (HTML formatted):
+---------------------
+<a href="https://www.mediapen.com/news/view/1144092" target="_blank" style="font-weight:600; color:#c41e3a;">[2026 세계시장 성적표⑤]삼성·LG OLED 매출 64%…중국 추격 속 고부가 ...</a>
+<a href="https://www.newspim.com/news/view/20261130000902" target="_blank" style="font-weight:600; color:#c41e3a;">中  BOE , 비전옥스 인수 추진…삼성디스플레이 턱밑 추격</a>
+<a href="https://www.etnews.com/20261207000256" target="_blank" style="font-weight:600; color:#c41e3a;">상반기 OLED 점유율  삼성 D 45.6%·LGD 22.7% 1, 2위…중소형은 BOE 2위 약진</a>
+
+================================================================================
+Rank #8: tcl|하이센스 (Total Sentences: 158, Type: rivalry)
+Top 3 Evidence Links (HTML formatted):
+---------------------
+<a href="http://www.smarttimes.co.kr/news/articleView.html?idxno=51263" target="_blank" style="font-weight:600; color:#c41e3a;">[위기의 삼성 TV, 흔들리는 세계 1위] ① 반도체 107조 이익 잔치 뒤 TV·...</a>
+<a href="https://www.asiaa.co.kr/news/articleView.html?idxno=277317" target="_blank" style="font-weight:600; color:#c41e3a;">"'행동하는 AI' 전면에"...삼성·LG전자, CES 2027 승부수</a>
+<a href="https://www.autodaily.co.kr/news/articleView.html?idxno=602582" target="_blank" style="font-weight:600; color:#c41e3a;">소니. 하이센스· TCL , 美서 개인정보 침해 잇단 피소⋯스마트TV 광고사업...</a>
+
+================================================================================
+Rank #9: amd|엔비디아 (Total Sentences: 123, Type: partnership)
+Top 3 Evidence Links (HTML formatted):
+---------------------
+<a href="https://www.widedaily.com/news/articleView.html?idxno=306561" target="_blank" style="font-weight:600; color:#065f46;">[특징주] 프로텍, 반도체 장비 테마 매수세 유입에 급등...후공정 패키지...</a>
+<a href="https://www.widedaily.com/news/articleView.html?idxno=306559" target="_blank" style="font-weight:600; color:#065f46;">[특징주] 오픈엣지테크놀로지, 美 반도체 급등 속 CXL 관련주 강세에 11...</a>
+<a href="https://www.widedaily.com/news/articleView.html?idxno=306560" target="_blank" style="font-weight:600; color:#065f46;">[특징주] 엑시콘, 반도체 테마 매수세 유입에 후속 상승 지속...메모리 ...</a>
+
+================================================================================
+Rank #10: lg디스플레이|lg전자 (Total Sentences: 121, Type: partnership)
+Top 3 Evidence Links (HTML formatted):
+---------------------
+<a href="https://www.g-enews.com/view.php?ud=2026122422152565102bd56fbc3c_1" target="_blank" style="font-weight:600; color:#065f46;">［CES 2027 인사이드②］LG, 초경량 그램부터 로봇 눈·손까지…AI 사업...</a>
+<a href="https://www.venturesquare.net/1132188/" target="_blank" style="font-weight:600; color:#065f46;">쿠도커뮤니케이션, 303인치  마이크로LED 로 미술관의 관람 경험 바꾼다…...</a>
+<a href="http://www.inews24.com/view/2031446" target="_blank" style="font-weight:600; color:#065f46;">LG전자·LG디스플레이, 예술의전당에 303인치  마이크로LED  설치</a>

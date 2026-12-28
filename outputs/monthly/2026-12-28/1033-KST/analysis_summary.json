@@ -1,0 +1,46 @@
+{
+  "timestamp": "2026-12-28T01:32:25Z",
+  "matrix_stats": {},
+  "network_stats": {
+    "num_nodes": 80,
+    "num_edges": 572,
+    "top_pairs": [
+      {
+        "source": "sk하이닉스",
+        "target": "삼성전자",
+        "weight": 1149,
+        "rel_type": "partnership",
+        "evidence": "<a href=\"http://www.4th.kr/news/articleView.html?idxno=2123526\" target=\"_blank\" style=\"font-weight:600; color:#065f46;\">호남 반도체 클러스터 '속도전'…6.3GW 전력망 구축 본격화</a><br><a href=\"http://www.inews24.com/view/9991514\" target=\"_blank\" style=\"font-weight:600; color:#065f46;\">美만이 아니다…42개국 협의체도 첨단 메모리·후공정 수출통제 논의</a><br><a href=\"https://www.news2day.co.kr/article/20261223500056\" target=\"_blank\" style=\"font-weight:600; color:#065f46;\">[N2 모닝 경제 브리핑-12월 24일] 美 증시, 반도체주 반등에 3대 지수 동...</a>"
+      },
+      {
+        "source": "lg전자",
+        "target": "삼성전자",
+        "weight": 818,
+        "rel_type": "rivalry",
+        "evidence": "<a href=\"https://www.hankookilbo.com/news/article/A2026120416070001114?did=NA\" target=\"_blank\" style=\"font-weight:600; color:#c41e3a;\">TCL·하이센스TV 출하량 삼성·LG 또 넘었다... \"프리미엄으로 맞선다\"</a><br><a href=\"https://www.pinpointnews.co.kr/news/articleView.html?idxno=511923\" target=\"_blank\" style=\"font-weight:600; color:#c41e3a;\">中 BOE에 손 내미는 삼성· LG 전자...커져만 가는 중국  디스플레이  의존도</a><br><a href=\"http://www.choicenews.co.kr/news/articleView.html?idxno=173907\" target=\"_blank\" style=\"font-weight:600; color:#c41e3a;\">LG전자, 3분기 프리미엄 TV 시장 성장 주도...비결은?</a>"
+      },
+      {
+        "source": "삼성전자",
+        "target": "애플",
+        "weight": 368,
+        "rel_type": "rivalry",
+        "evidence": "<a href=\"https://www.businesspost.co.kr/BP?command=article_view&num=451692\" target=\"_blank\" style=\"font-weight:600; color:#c41e3a;\">[Who Is ?] 노태문 삼성전자 대표이사 사장</a><br><a href=\"https://www.businesspost.co.kr/BP?command=article_view&num=451692\" target=\"_blank\" style=\"font-weight:600; color:#c41e3a;\">[Who Is ?] 노태문 삼성전자 대표이사 사장</a><br><a href=\"https://www.businesspost.co.kr/BP?command=article_view&num=451692\" target=\"_blank\" style=\"font-weight:600; color:#c41e3a;\">[Who Is ?] 노태문 삼성전자 대표이사 사장</a>"
+      },
+      {
+        "source": "구글",
+        "target": "삼성전자",
+        "weight": 317,
+        "rel_type": "partnership",
+        "evidence": "<a href=\"https://www.mk.co.kr/article/12232521\" target=\"_blank\" style=\"font-weight:600; color:#065f46;\">[단독] 이재용 회장 장녀 이원주씨 실리콘밸리 구글 본사 입사</a><br><a href=\"https://www.mk.co.kr/article/12232521\" target=\"_blank\" style=\"font-weight:600; color:#065f46;\">[단독] 이재용 회장 장녀 이원주씨 실리콘밸리 구글 본사 입사</a><br><a href=\"https://www.businesspost.co.kr/BP?command=article_view&num=451692\" target=\"_blank\" style=\"font-weight:600; color:#065f46;\">[Who Is ?] 노태문 삼성전자 대표이사 사장</a>"
+      },
+      {
+        "source": "메타",
+        "target": "아마존",
+        "weight": 84,
+        "rel_type": "neutral",
+        "evidence": "<a href=\"https://www.wolyo.co.kr/news/articleView.html?idxno=321125\" target=\"_blank\" style=\"color:#555;\">AI 버블 터지면, 그 많은 투자금은 어디로?…'누가 벌고 누가 빚을 떠안...</a><br><a href=\"http://coinreaders.com/274133\" target=\"_blank\" style=\"color:#555;\">[서학개미 레이더] 메타 릴스, 인도 TV로…한 앱에 계정 5개</a><br><a href=\"https://www.newspim.com/news/view/20261127001366\" target=\"_blank\" style=\"color:#555;\">뉴욕증시 프리뷰, AI·반도체주 저가 매수에 나스닥 선물 2% 상승…금리...</a>"
+      }
+    ],
+    "top_hub": "삼성전자"
+  }
+}
