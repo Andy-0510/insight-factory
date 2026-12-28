@@ -5592,6 +5592,17 @@
     ]
   },
   "monthly": {
+    "2026-12-28": [
+      {
+        "time": "1033-KST",
+        "reports": [
+          {
+            "name": "monthly_report.html",
+            "path": "outputs/monthly/2026-12-28/1033-KST/monthly_report.html"
+          }
+        ]
+      }
+    ],
     "2026-11-28": [
       {
         "time": "1318-KST",
