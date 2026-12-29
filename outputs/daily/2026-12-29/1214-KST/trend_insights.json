@@ -1,0 +1,102 @@
+{
+  "summary": "일간 실행에서는 LLM 요약이 생성되지 않습니다.",
+  "top_topics": [
+    {
+      "topic_id": 0,
+      "topic_name": "Topic #0",
+      "summary": "",
+      "words": [
+        "연구",
+        "ai",
+        "반도체",
+        "2026년",
+        "교육"
+      ]
+    },
+    {
+      "topic_id": 1,
+      "topic_name": "Topic #1",
+      "summary": "",
+      "words": [
+        "ar",
+        "디스플레이",
+        "rgb",
+        "광학",
+        "삼성디스플레이는"
+      ]
+    },
+    {
+      "topic_id": 2,
+      "topic_name": "Topic #2",
+      "summary": "",
+      "words": [
+        "별세",
+        "김충식 현대상선",
+        "사장 별세",
+        "김충식",
+        "현대상선 사장"
+      ]
+    },
+    {
+      "topic_id": 3,
+      "topic_name": "Topic #3",
+      "summary": "",
+      "words": [
+        "oled",
+        "qd",
+        "모니터",
+        "5형",
+        "qd oled"
+      ]
+    },
+    {
+      "topic_id": 4,
+      "topic_name": "Topic #4",
+      "summary": "",
+      "words": [
+        "게임",
+        "pc",
+        "아이폰",
+        "프로",
+        "게임을"
+      ]
+    },
+    {
+      "topic_id": 5,
+      "topic_name": "Topic #5",
+      "summary": "",
+      "words": [
+        "ai",
+        "ces",
+        "tv",
+        "로봇",
+        "에이전틱"
+      ]
+    },
+    {
+      "topic_id": 6,
+      "topic_name": "Topic #6",
+      "summary": "",
+      "words": [
+        "사유",
+        "규모",
+        "체결",
+        "공시했다",
+        "결정"
+      ]
+    },
+    {
+      "topic_id": 7,
+      "topic_name": "Topic #7",
+      "summary": "",
+      "words": [
+        "반도체",
+        "흐림",
+        "예상됐다",
+        "따른",
+        "수출"
+      ]
+    }
+  ],
+  "evidence": {}
+}
