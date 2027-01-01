@@ -4875,6 +4875,17 @@
     ]
   },
   "weekly": {
+    "2027-01-01": [
+      {
+        "time": "1133-KST",
+        "reports": [
+          {
+            "name": "weekly_report.html",
+            "path": "outputs/weekly/2027-01-01/1133-KST/weekly_report.html"
+          }
+        ]
+      }
+    ],
     "2026-12-25": [
       {
         "time": "1109-KST",
