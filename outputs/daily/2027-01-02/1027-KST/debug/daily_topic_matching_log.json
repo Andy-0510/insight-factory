@@ -1,0 +1,170 @@
+{
+  "metadata": {
+    "date": "2027-01-02",
+    "assigned_count": 2,
+    "uncategorized_count": 0,
+    "embedding_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
+  },
+  "matching_process_log": [
+    "[WIN] Topic 0 -> 'Flexible_Display_Topic' (Score: 0.3304)",
+    "[WIN] Topic 1 -> 'Transparent_Display_Topic' (Score: 0.2219)"
+  ],
+  "topic_similarity_scores": {
+    "0": [
+      [
+        "Flexible_Display_Topic",
+        0.330364853143692
+      ],
+      [
+        "Foldable_Display_Topic",
+        0.30581432580947876
+      ],
+      [
+        "Set_Manufacturer",
+        0.2915586829185486
+      ],
+      [
+        "Panel_Manufacturer",
+        0.28911465406417847
+      ],
+      [
+        "MicroLED_Topic",
+        0.27212679386138916
+      ],
+      [
+        "IT_OLED_Topic",
+        0.2685440182685852
+      ],
+      [
+        "OLED_Topic",
+        0.26386576890945435
+      ],
+      [
+        "Automotive_Display_Topic",
+        0.2575768530368805
+      ],
+      [
+        "Display_Materials_Topic",
+        0.23413649201393127
+      ],
+      [
+        "Gaming_Monitor_Topic",
+        0.2313191294670105
+      ],
+      [
+        "Quantum_Dot_Topic",
+        0.2193075269460678
+      ],
+      [
+        "Transparent_Display_Topic",
+        0.20965346693992615
+      ],
+      [
+        "Smartphone_Display_Topic",
+        0.19366872310638428
+      ],
+      [
+        "Apple_Display_Topic",
+        0.14169472455978394
+      ],
+      [
+        "Material_Supplier",
+        0.13755333423614502
+      ],
+      [
+        "Equipment_Maker",
+        0.13270431756973267
+      ],
+      [
+        "XR_Device_Topic",
+        0.11973385512828827
+      ],
+      [
+        "TV_Display_Topic",
+        0.1028563380241394
+      ],
+      [
+        "Platform_Company",
+        0.09932857006788254
+      ]
+    ],
+    "1": [
+      [
+        "Transparent_Display_Topic",
+        0.22191384434700012
+      ],
+      [
+        "Quantum_Dot_Topic",
+        0.199591264128685
+      ],
+      [
+        "Set_Manufacturer",
+        0.191024050116539
+      ],
+      [
+        "Automotive_Display_Topic",
+        0.16699004173278809
+      ],
+      [
+        "Material_Supplier",
+        0.15373460948467255
+      ],
+      [
+        "MicroLED_Topic",
+        0.1517566740512848
+      ],
+      [
+        "Flexible_Display_Topic",
+        0.15001699328422546
+      ],
+      [
+        "Equipment_Maker",
+        0.1440558284521103
+      ],
+      [
+        "Platform_Company",
+        0.1382824033498764
+      ],
+      [
+        "Foldable_Display_Topic",
+        0.1270858496427536
+      ],
+      [
+        "TV_Display_Topic",
+        0.1263895034790039
+      ],
+      [
+        "Panel_Manufacturer",
+        0.1160670667886734
+      ],
+      [
+        "Display_Materials_Topic",
+        0.10838339477777481
+      ],
+      [
+        "Gaming_Monitor_Topic",
+        0.0930560752749443
+      ],
+      [
+        "IT_OLED_Topic",
+        0.08470571041107178
+      ],
+      [
+        "Smartphone_Display_Topic",
+        0.05433977022767067
+      ],
+      [
+        "OLED_Topic",
+        0.046848513185977936
+      ],
+      [
+        "XR_Device_Topic",
+        0.02598079852759838
+      ]
+    ]
+  },
+  "final_mapping": {
+    "0": "Flexible_Display_Topic",
+    "1": "Transparent_Display_Topic"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "summary": "일간 실행에서는 LLM 요약이 생성되지 않습니다.",
+  "top_topics": [
+    {
+      "topic_id": 0,
+      "topic_name": "Topic #0",
+      "summary": "",
+      "words": [
+        "경찰은",
+        "부정행위를",
+        "초소형",
+        "세무사",
+        "경찰"
+      ]
+    },
+    {
+      "topic_id": 1,
+      "topic_name": "Topic #1",
+      "summary": "",
+      "words": [
+        "임직원이",
+        "폐전자제품",
+        "esg",
+        "온실가스",
+        "캠페인"
+      ]
+    }
+  ],
+  "evidence": {}
+}
